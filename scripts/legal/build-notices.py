@@ -18,9 +18,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / '.expo/qa-receipts/production-licenses.json'
 OUTPUT = ROOT / 'docs/dependency-notices.md'
-METRO_SOURCE = 'https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE'
+METRO_VERSIONS = ('0.87.1', '0.88.2')
 HERMES_SOURCE = ('https://raw.githubusercontent.com/facebook/hermes/'
-                 'd412d3bd851278712c20cca25d094e32641a0465/LICENSE')
+                 '9a115f15785851f4ff2747ebb090ddd066fc8ad2/LICENSE')
 
 
 def main():
@@ -42,10 +42,11 @@ def main():
         package_dir = Path(metadata.get('path', ''))
         text = metadata.get('licenseText') or ''
         source = 'Installed package license text'
-        if not text and name.startswith('metro-') and name.endswith('@0.87.1'):
-            text = (ROOT / 'scripts/legal/upstream/metro-v0.87.1-LICENSE.txt').read_text()
-            source = METRO_SOURCE
-        if not text and name == 'hermes-compiler@260318099.0.4':
+        version = name.rsplit('@', 1)[-1]
+        if not text and name.startswith('metro-') and version in METRO_VERSIONS:
+            text = (ROOT / f'scripts/legal/upstream/metro-v{version}-LICENSE.txt').read_text()
+            source = f'https://raw.githubusercontent.com/facebook/metro/v{version}/LICENSE'
+        if not text and name == 'hermes-compiler@260318099.0.5':
             text = (ROOT / 'scripts/legal/upstream/hermes-LICENSE.txt').read_text()
             source = HERMES_SOURCE + ' (commit from published npm version gitHead)'
         notices = []

@@ -6,7 +6,7 @@ This graph includes transitive build tools (including Metro and TypeScript). It 
 
 Package publisher/email metadata and local filesystem paths are omitted. Required copyright/contact details inside original license notices are preserved. Identical complete notices are shared by reference; distinct copyright text and additional NOTICE files remain separate.
 
-Packages: 528. Complete notice groups: 266. Unresolved package notices: 3.
+Packages: 548. Complete notice groups: 259. Unresolved package notices: 3.
 
 ## Unresolved notices
 
@@ -91,39 +91,40 @@ Packages: 528. Complete notice groups: 266. Unresolved package notices: 3.
 | `@babel/template@7.29.7` | MIT | [Notice 2](#notice-2) |
 | `@babel/traverse@7.29.10` | MIT | [Notice 2](#notice-2) |
 | `@babel/types@7.29.8` | MIT | [Notice 2](#notice-2) |
-| `@expo/cli@58.1.11` | MIT | [Notice 7](#notice-7) |
+| `@expo/cli@58.1.25` | MIT | [Notice 7](#notice-7) |
 | `@expo/code-signing-certificates@0.0.7` | MIT | [Notice 8](#notice-8) |
-| `@expo/config-plugins@58.0.9` | MIT | [Notice 7](#notice-7) |
+| `@expo/config-plugins@58.0.14` | MIT | [Notice 7](#notice-7) |
 | `@expo/config-types@58.0.3` | MIT | [Notice 8](#notice-8) |
-| `@expo/config@58.0.6` | MIT | [Notice 7](#notice-7) |
+| `@expo/config@58.0.13` | MIT | [Notice 7](#notice-7) |
 | `@expo/devcert@1.2.2` | MIT | [Notice 9](#notice-9) |
 | `@expo/devtools@58.0.2` | MIT | [Notice 7](#notice-7) |
 | `@expo/dom-webview@58.0.2` | MIT | [Notice 7](#notice-7) |
-| `@expo/env@2.5.2` | MIT | [Notice 10](#notice-10) |
-| `@expo/fingerprint@0.21.5` | MIT | [Notice 7](#notice-7) |
-| `@expo/image-utils@0.12.5` | MIT | [Notice 7](#notice-7) |
-| `@expo/inline-modules@0.2.6` | MIT | [Notice 7](#notice-7) |
+| `@expo/env@2.6.0` | MIT | [Notice 10](#notice-10) |
+| `@expo/fingerprint@0.22.0` | MIT | [Notice 7](#notice-7) |
+| `@expo/image-utils@0.12.7` | MIT | [Notice 7](#notice-7) |
+| `@expo/inline-modules@0.2.11` | MIT | [Notice 7](#notice-7) |
 | `@expo/json-file@11.2.1` | MIT | [Notice 7](#notice-7) |
-| `@expo/local-build-cache-provider@58.0.6` | MIT | [Notice 7](#notice-7) |
+| `@expo/local-build-cache-provider@58.0.13` | MIT | [Notice 7](#notice-7) |
 | `@expo/log-box-utils@58.0.2` | MIT | [Notice 7](#notice-7) |
-| `@expo/log-box@58.0.12` | MIT | [Notice 7](#notice-7) |
-| `@expo/metro-config@58.0.14` | MIT | [Notice 7](#notice-7) |
-| `@expo/metro-file-map@58.0.5` | MIT | [Notice 7](#notice-7) |
-| `@expo/metro-runtime@58.0.14` | MIT | [Notice 7](#notice-7) |
-| `@expo/metro@58.0.0` | MIT | [Notice 11](#notice-11) |
+| `@expo/log-box@58.0.16` | MIT | [Notice 7](#notice-7) |
+| `@expo/metro-config@58.0.27` | MIT | [Notice 7](#notice-7) |
+| `@expo/metro-file-map@58.0.10` | MIT | [Notice 7](#notice-7) |
+| `@expo/metro-runtime@58.0.19` | MIT | [Notice 7](#notice-7) |
+| `@expo/metro@58.1.1` | MIT | [Notice 11](#notice-11) |
+| `@expo/modules-macros-linux-x64@0.33.0` | MIT | [Notice 7](#notice-7) |
 | `@expo/osascript@2.8.1` | MIT | [Notice 7](#notice-7) |
 | `@expo/package-manager@1.14.2` | MIT | [Notice 7](#notice-7) |
 | `@expo/platforms@58.0.1` | MIT | [Notice 10](#notice-10) |
-| `@expo/plist@0.10.1` | MIT | [Notice 7](#notice-7) |
-| `@expo/prebuild-config@58.0.14` | MIT | [Notice 7](#notice-7) |
-| `@expo/require-utils@58.0.4` | MIT | [Notice 12](#notice-12) |
-| `@expo/router-server@58.0.14` | MIT | [Notice 7](#notice-7) |
-| `@expo/schema-utils@58.0.2` | MIT | [Notice 12](#notice-12) |
+| `@expo/plist@0.10.2` | MIT | [Notice 7](#notice-7) |
+| `@expo/prebuild-config@58.0.21` | MIT | [Notice 7](#notice-7) |
+| `@expo/require-utils@58.0.6` | MIT | [Notice 12](#notice-12) |
+| `@expo/router-server@58.0.27` | MIT | [Notice 7](#notice-7) |
+| `@expo/schema-utils@58.0.3` | MIT | [Notice 12](#notice-12) |
 | `@expo/sdk-runtime-versions@1.0.1` | MIT | [Notice 12](#notice-12) |
 | `@expo/spawn-async@1.8.0` | MIT | [Notice 13](#notice-13) |
 | `@expo/sudo-prompt@9.3.2` | MIT | [Notice 14](#notice-14) |
-| `@expo/ui@58.0.20` | MIT | [Notice 15](#notice-15) |
-| `@expo/ws-tunnel@2.0.1` | MIT | [Notice 12](#notice-12) |
+| `@expo/ui@58.1.2` | MIT | [Notice 15](#notice-15) |
+| `@expo/ws-tunnel@2.1.2` | MIT | [Notice 12](#notice-12) |
 | `@expo/xcpretty@4.4.7` | MIT | [Notice 16](#notice-16) |
 | `@isaacs/ttlcache@1.4.1` | ISC | [Notice 17](#notice-17) |
 | `@jest/schemas@29.6.3` | MIT | [Notice 18](#notice-18) |
@@ -134,7 +135,7 @@ Packages: 528. Complete notice groups: 266. Unresolved package notices: 3.
 | `@jridgewell/source-map@0.3.11` | MIT | [Notice 19](#notice-19) |
 | `@jridgewell/sourcemap-codec@1.6.0` | MIT | [Notice 19](#notice-19) |
 | `@jridgewell/trace-mapping@0.3.31` | MIT | [Notice 19](#notice-19) |
-| `@noxcturnal/noxcturnal-darwin-arm64@0.1.4` | MIT | [Notice 21](#notice-21) |
+| `@noxcturnal/noxcturnal-linux-x64-gnu@0.2.3` | MIT | [Notice 21](#notice-21) |
 | `@oxc-project/types@0.154.0` | MIT | [Notice 22](#notice-22) |
 | `@radix-ui/primitive@1.2.0` | MIT | [Notice 23](#notice-23) |
 | `@radix-ui/react-collection@1.2.0` | MIT | [Notice 23](#notice-23) |
@@ -152,32 +153,42 @@ Packages: 528. Complete notice groups: 266. Unresolved package notices: 3.
 | `@radix-ui/react-use-effect-event@0.0.5` | MIT | [Notice 23](#notice-23) |
 | `@radix-ui/react-use-is-hydrated@0.1.3` | MIT | [Notice 23](#notice-23) |
 | `@radix-ui/react-use-layout-effect@1.1.4` | MIT | [Notice 23](#notice-23) |
-| `@react-native-masked-view/masked-view@0.3.2` | MIT | [Notice 24](#notice-24) |
-| `@react-native/asset-utils@0.88.0` | MIT | [Notice 25](#notice-25) |
-| `@react-native/babel-plugin-codegen@0.88.0` | MIT | [Notice 26](#notice-26) |
-| `@react-native/babel-preset@0.88.0` | MIT | [Notice 27](#notice-27) |
-| `@react-native/codegen@0.88.0` | MIT | [Notice 28](#notice-28) |
-| `@react-native/community-cli-plugin@0.88.0` | MIT | [Notice 29](#notice-29) |
-| `@react-native/debugger-frontend@0.88.0` | BSD-3-Clause | [Notice 30](#notice-30) |
-| `@react-native/debugger-shell@0.88.0` | MIT | [Notice 31](#notice-31) |
-| `@react-native/dev-middleware@0.88.0` | MIT | [Notice 32](#notice-32) |
-| `@react-native/gradle-plugin@0.88.0` | MIT | [Notice 33](#notice-33) |
-| `@react-native/js-polyfills@0.88.0` | MIT | [Notice 34](#notice-34) |
-| `@react-native/metro-babel-transformer@0.88.0` | MIT | [Notice 35](#notice-35) |
-| `@react-native/metro-config@0.88.0` | MIT | [Notice 36](#notice-36) |
-| `@react-native/normalize-colors@0.74.89` | MIT | [Notice 37](#notice-37) |
-| `@react-native/normalize-colors@0.88.0` | MIT | [Notice 38](#notice-38) |
-| `@react-native/virtualized-lists@0.88.0` | MIT | [Notice 39](#notice-39) |
-| `@ronradtke/react-native-markdown-display@8.1.0` | MIT | [Notice 40](#notice-40) |
-| `@sinclair/typebox@0.27.12` | MIT | [Notice 41](#notice-41) |
-| `@types/istanbul-lib-coverage@2.0.6` | MIT | [Notice 42](#notice-42) |
-| `@types/istanbul-lib-report@3.0.3` | MIT | [Notice 42](#notice-42) |
-| `@types/istanbul-reports@3.0.4` | MIT | [Notice 42](#notice-42) |
-| `@types/node@26.6.5` | MIT | [Notice 42](#notice-42) |
-| `@types/react-test-renderer@19.3.0` | MIT | [Notice 42](#notice-42) |
-| `@types/react@19.3.0` | MIT | [Notice 42](#notice-42) |
-| `@types/yargs-parser@21.0.3` | MIT | [Notice 42](#notice-42) |
-| `@types/yargs@17.0.35` | MIT | [Notice 42](#notice-42) |
+| `@react-native/asset-utils@0.88.2` | MIT | [Notice 24](#notice-24) |
+| `@react-native/babel-plugin-codegen@0.88.0` | MIT | [Notice 25](#notice-25) |
+| `@react-native/babel-plugin-codegen@0.88.2` | MIT | [Notice 25](#notice-25) |
+| `@react-native/babel-preset@0.88.0` | MIT | [Notice 26](#notice-26) |
+| `@react-native/codegen@0.88.0` | MIT | [Notice 27](#notice-27) |
+| `@react-native/codegen@0.88.2` | MIT | [Notice 27](#notice-27) |
+| `@react-native/community-cli-plugin@0.88.2` | MIT | [Notice 28](#notice-28) |
+| `@react-native/debugger-frontend@0.88.2` | BSD-3-Clause | [Notice 29](#notice-29) |
+| `@react-native/debugger-shell@0.88.2` | MIT | [Notice 30](#notice-30) |
+| `@react-native/dev-middleware@0.88.2` | MIT | [Notice 31](#notice-31) |
+| `@react-native/gradle-plugin@0.88.2` | MIT | [Notice 32](#notice-32) |
+| `@react-native/js-polyfills@0.88.0` | MIT | [Notice 33](#notice-33) |
+| `@react-native/js-polyfills@0.88.2` | MIT | [Notice 33](#notice-33) |
+| `@react-native/metro-babel-transformer@0.88.0` | MIT | [Notice 34](#notice-34) |
+| `@react-native/metro-config@0.88.0` | MIT | [Notice 35](#notice-35) |
+| `@react-native/normalize-colors@0.74.89` | MIT | [Notice 36](#notice-36) |
+| `@react-native/normalize-colors@0.88.1` | MIT | [Notice 37](#notice-37) |
+| `@react-native/normalize-colors@0.88.2` | MIT | [Notice 37](#notice-37) |
+| `@react-native/virtualized-lists@0.88.2` | MIT | [Notice 38](#notice-38) |
+| `@ronradtke/react-native-markdown-display@8.1.0` | MIT | [Notice 39](#notice-39) |
+| `@sinclair/typebox@0.27.12` | MIT | [Notice 40](#notice-40) |
+| `@types/babel__core@7.20.5` | MIT | [Notice 41](#notice-41) |
+| `@types/babel__generator@7.27.1` | MIT | [Notice 41](#notice-41) |
+| `@types/babel__template@7.4.4` | MIT | [Notice 41](#notice-41) |
+| `@types/babel__traverse@7.28.0` | MIT | [Notice 41](#notice-41) |
+| `@types/connect@3.4.38` | MIT | [Notice 41](#notice-41) |
+| `@types/istanbul-lib-coverage@2.0.6` | MIT | [Notice 41](#notice-41) |
+| `@types/istanbul-lib-report@3.0.3` | MIT | [Notice 41](#notice-41) |
+| `@types/istanbul-reports@3.0.4` | MIT | [Notice 41](#notice-41) |
+| `@types/node@26.6.5` | MIT | [Notice 41](#notice-41) |
+| `@types/react-test-renderer@19.3.0` | MIT | [Notice 41](#notice-41) |
+| `@types/react@19.3.0` | MIT | [Notice 41](#notice-41) |
+| `@types/source-map@0.5.2` | MIT | [Notice 42](#notice-42) |
+| `@types/ws@7.4.7` | MIT | [Notice 41](#notice-41) |
+| `@types/yargs-parser@21.0.3` | MIT | [Notice 41](#notice-41) |
+| `@types/yargs@17.0.35` | MIT | [Notice 41](#notice-41) |
 | `@ungap/structured-clone@1.4.0` | ISC | [Notice 43](#notice-43) |
 | `@xmldom/xmldom@0.8.15` | MIT | [Notice 44](#notice-44) |
 | `@xmldom/xmldom@0.9.12` | MIT | [Notice 44](#notice-44) |
@@ -185,7 +196,7 @@ Packages: 528. Complete notice groups: 266. Unresolved package notices: 3.
 | `accepts@2.0.0` | MIT | [Notice 45](#notice-45) |
 | `acorn@8.19.0` | MIT | [Notice 46](#notice-46) |
 | `agent-base@7.1.4` | MIT | [Notice 47](#notice-47) |
-| `agent-cli-detector@0.1.7` | MIT | [Notice 48](#notice-48) |
+| `agent-cli-detector@0.1.8` | MIT | [Notice 48](#notice-48) |
 | `anser@1.4.10` | MIT | [Notice 49](#notice-49) |
 | `ansi-escapes@4.3.2` | MIT | [Notice 50](#notice-50) |
 | `ansi-regex@4.1.1` | MIT | [Notice 51](#notice-51) |
@@ -203,7 +214,7 @@ Packages: 528. Complete notice groups: 266. Unresolved package notices: 3.
 | `babel-plugin-react-native-web@0.21.4` | MIT | [Notice 56](#notice-56) |
 | `babel-plugin-syntax-hermes-parser@0.36.1` | MIT | [Notice 18](#notice-18) |
 | `babel-plugin-transform-flow-enums@0.0.2` | MIT | [Notice 57](#notice-57) |
-| `babel-preset-expo@58.0.17` | MIT | [Notice 7](#notice-7) |
+| `babel-preset-expo@58.0.30` | MIT | [Notice 7](#notice-7) |
 | `balanced-match@4.0.4` | MIT | [Notice 58](#notice-58) |
 | `base64-js@1.5.1` | MIT | [Notice 59](#notice-59) |
 | `baseline-browser-mapping@2.11.29` | Apache-2.0 | [Notice 60](#notice-60) |
@@ -252,300 +263,309 @@ Packages: 528. Complete notice groups: 266. Unresolved package notices: 3.
 | `debug@2.6.9` | MIT | [Notice 93](#notice-93) |
 | `debug@3.2.7` | MIT | [Notice 93](#notice-93) |
 | `debug@4.4.3` | MIT | [Notice 94](#notice-94) |
-| `deepmerge@4.3.1` | MIT | [Notice 95](#notice-95) |
-| `defaults@1.0.4` | MIT | [Notice 96](#notice-96) |
+| `defaults@1.0.4` | MIT | [Notice 95](#notice-95) |
 | `define-lazy-prop@2.0.0` | MIT | [Notice 51](#notice-51) |
-| `depd@2.0.0` | MIT | [Notice 97](#notice-97) |
-| `destroy@1.2.0` | MIT | [Notice 98](#notice-98) |
-| `detect-libc@2.1.2` | Apache-2.0 | [Notice 99](#notice-99) |
+| `depd@2.0.0` | MIT | [Notice 96](#notice-96) |
+| `destroy@1.2.0` | MIT | [Notice 97](#notice-97) |
+| `detect-libc@2.1.2` | Apache-2.0 | [Notice 98](#notice-98) |
 | `dnssd-advertise@1.1.6` | MIT | [Notice 1](#notice-1) |
-| `ee-first@1.1.1` | MIT | [Notice 100](#notice-100) |
-| `electron-to-chromium@1.5.458` | ISC | [Notice 101](#notice-101) |
-| `emoji-regex@8.0.0` | MIT | [Notice 102](#notice-102) |
-| `encodeurl@1.0.2` | MIT | [Notice 103](#notice-103) |
-| `encodeurl@2.0.0` | MIT | [Notice 103](#notice-103) |
-| `entities@3.0.1` | BSD-2-Clause | [Notice 104](#notice-104) |
-| `error-stack-parser@2.1.4` | MIT | [Notice 105](#notice-105) |
-| `es-errors@1.3.0` | MIT | [Notice 106](#notice-106) |
-| `escalade@3.2.0` | MIT | [Notice 107](#notice-107) |
-| `escape-html@1.0.3` | MIT | [Notice 108](#notice-108) |
+| `ee-first@1.1.1` | MIT | [Notice 99](#notice-99) |
+| `electron-to-chromium@1.5.458` | ISC | [Notice 100](#notice-100) |
+| `emoji-regex@8.0.0` | MIT | [Notice 101](#notice-101) |
+| `encodeurl@1.0.2` | MIT | [Notice 102](#notice-102) |
+| `encodeurl@2.0.0` | MIT | [Notice 102](#notice-102) |
+| `entities@3.0.1` | BSD-2-Clause | [Notice 103](#notice-103) |
+| `error-stack-parser@2.1.4` | MIT | [Notice 104](#notice-104) |
+| `es-errors@1.3.0` | MIT | [Notice 105](#notice-105) |
+| `escalade@3.2.0` | MIT | [Notice 106](#notice-106) |
+| `escape-html@1.0.3` | MIT | [Notice 107](#notice-107) |
 | `escape-string-regexp@1.0.5` | MIT | [Notice 73](#notice-73) |
-| `etag@1.8.1` | MIT | [Notice 109](#notice-109) |
-| `expo-asset@58.0.16` | MIT | [Notice 7](#notice-7) |
-| `expo-constants@58.0.12` | MIT | [Notice 7](#notice-7) |
-| `expo-file-system@58.0.9` | MIT | [Notice 7](#notice-7) |
-| `expo-font@58.0.8` | MIT | [Notice 7](#notice-7) |
-| `expo-glass-effect@58.0.4` | MIT | [Notice 7](#notice-7) |
-| `expo-keep-awake@58.0.3` | MIT | [Notice 7](#notice-7) |
-| `expo-linking@58.0.13` | MIT | [Notice 7](#notice-7) |
-| `expo-modules-autolinking@58.0.13` | MIT | [Notice 7](#notice-7) |
-| `expo-modules-core@58.0.22` | MIT | [Notice 7](#notice-7) |
-| `expo-modules-jsi@58.0.15` | MIT | [Notice 7](#notice-7) |
-| `expo-modules-macros@0.20.0` | MIT | [Notice 7](#notice-7) |
-| `expo-router@58.0.23` | MIT | [Notice 110](#notice-110) |
-| `expo-server@58.0.5` | MIT | [Notice 7](#notice-7) |
-| `expo-status-bar@58.0.3` | MIT | [Notice 7](#notice-7) |
-| `expo-system-ui@58.0.6` | MIT | [Notice 7](#notice-7) |
-| `expo@58.0.14` | MIT | [Notice 7](#notice-7) |
-| `exponential-backoff@3.1.3` | Apache-2.0 | [Notice 111](#notice-111) |
-| `fb-dotslash@0.5.8` | (MIT OR Apache-2.0) | [Notice 112](#notice-112) |
+| `etag@1.8.1` | MIT | [Notice 108](#notice-108) |
+| `expo-asset@58.0.21` | MIT | [Notice 7](#notice-7) |
+| `expo-constants@58.0.16` | MIT | [Notice 7](#notice-7) |
+| `expo-file-system@58.0.18` | MIT | [Notice 7](#notice-7) |
+| `expo-font@58.0.12` | MIT | [Notice 7](#notice-7) |
+| `expo-glass-effect@58.0.6` | MIT | [Notice 7](#notice-7) |
+| `expo-keep-awake@58.0.4` | MIT | [Notice 7](#notice-7) |
+| `expo-linking@58.0.17` | MIT | [Notice 7](#notice-7) |
+| `expo-modules-autolinking@58.1.0` | MIT | [Notice 7](#notice-7) |
+| `expo-modules-cli@0.5.0` | MIT | [Notice 7](#notice-7) |
+| `expo-modules-core@58.2.2` | MIT | [Notice 7](#notice-7) |
+| `expo-modules-jsi@58.0.24` | MIT | [Notice 7](#notice-7) |
+| `expo-modules-macros@0.33.0` | MIT | [Notice 7](#notice-7) |
+| `expo-router@58.1.0` | MIT | [Notice 109](#notice-109) |
+| `expo-server@58.1.1` | MIT | [Notice 7](#notice-7) |
+| `expo-status-bar@58.0.6` | MIT | [Notice 7](#notice-7) |
+| `expo-system-ui@58.0.7` | MIT | [Notice 7](#notice-7) |
+| `expo@58.1.3` | MIT | [Notice 7](#notice-7) |
+| `exponential-backoff@3.1.3` | Apache-2.0 | [Notice 110](#notice-110) |
+| `fb-dotslash@0.5.8` | (MIT OR Apache-2.0) | [Notice 111](#notice-111) |
 | `fb-watchman@2.0.4` | MIT | [Notice 67](#notice-67) |
-| `fbjs-css-vars@1.0.2` | MIT | [Notice 113](#notice-113) |
-| `fbjs@3.0.5` | MIT | [Notice 113](#notice-113) |
-| `fdir@6.5.0` | MIT | [Notice 114](#notice-114) |
-| `fetch-nodeshim@0.4.10` | MIT | [Notice 115](#notice-115) |
+| `fbjs-css-vars@1.0.2` | MIT | [Notice 112](#notice-112) |
+| `fbjs@3.0.5` | MIT | [Notice 112](#notice-112) |
+| `fdir@6.5.0` | MIT | [Notice 113](#notice-113) |
+| `fetch-nodeshim@0.4.10` | MIT | [Notice 114](#notice-114) |
+| `fetch-nodeshim@0.4.12` | MIT | [Notice 114](#notice-114) |
 | `fill-range@7.1.1` | MIT | [Notice 65](#notice-65) |
-| `finalhandler@1.1.2` | MIT | [Notice 116](#notice-116) |
+| `finalhandler@1.1.2` | MIT | [Notice 115](#notice-115) |
 | `flow-enums-runtime@0.0.6` | MIT | [Notice 57](#notice-57) |
-| `flow-estree@0.327.0` | MIT | [Notice 117](#notice-117) |
-| `flow-estree@0.331.0` | MIT | [Notice 117](#notice-117) |
-| `flow-parser@0.327.0` | MIT | [Notice 118](#notice-118) |
-| `flow-parser@0.331.0` | MIT | [Notice 119](#notice-119) |
+| `flow-estree@0.327.0` | MIT | [Notice 116](#notice-116) |
+| `flow-estree@0.331.0` | MIT | [Notice 116](#notice-116) |
+| `flow-estree@0.340.0` | MIT | [Notice 116](#notice-116) |
+| `flow-parser@0.327.0` | MIT | [Notice 117](#notice-117) |
+| `flow-parser@0.331.0` | MIT | [Notice 118](#notice-118) |
+| `flow-parser@0.340.0` | MIT | [Notice 119](#notice-119) |
 | `fresh@0.5.2` | MIT | [Notice 120](#notice-120) |
 | `function-bind@1.1.2` | MIT | [Notice 121](#notice-121) |
 | `gensync@1.0.0-beta.2` | MIT | [Notice 122](#notice-122) |
 | `get-caller-file@2.0.5` | ISC | [Notice 123](#notice-123) |
-| `getenv@2.0.0` | MIT | [Notice 124](#notice-124) |
-| `glob@13.0.6` | BlueOak-1.0.0 | [Notice 125](#notice-125) |
-| `graceful-fs@4.2.11` | ISC | [Notice 126](#notice-126) |
+| `graceful-fs@4.2.11` | ISC | [Notice 124](#notice-124) |
 | `has-flag@3.0.0` | MIT | [Notice 51](#notice-51) |
 | `has-flag@4.0.0` | MIT | [Notice 51](#notice-51) |
-| `hasown@2.0.4` | MIT | [Notice 127](#notice-127) |
-| `hermes-compiler@260318099.0.4` | MIT | [Notice 128](#notice-128) |
+| `hasown@2.0.4` | MIT | [Notice 125](#notice-125) |
+| `hermes-compiler@260318099.0.5` | MIT | [Notice 126](#notice-126) |
 | `hermes-estree@0.36.1` | MIT | [Notice 18](#notice-18) |
 | `hermes-parser@0.36.1` | MIT | [Notice 18](#notice-18) |
-| `hosted-git-info@7.0.2` | ISC | [Notice 129](#notice-129) |
-| `html-parse-stringify@4.0.1` | MIT | [Notice 130](#notice-130) |
-| `http-errors@2.0.1` | MIT | [Notice 131](#notice-131) |
+| `hosted-git-info@7.0.2` | ISC | [Notice 127](#notice-127) |
+| `html-parse-stringify@4.0.1` | MIT | [Notice 128](#notice-128) |
+| `http-errors@2.0.1` | MIT | [Notice 129](#notice-129) |
 | `https-proxy-agent@7.0.6` | MIT | [Notice 47](#notice-47) |
-| `hyphenate-style-name@1.1.0` | BSD-3-Clause | [Notice 132](#notice-132) |
-| `i18next@26.4.7` | MIT | [Notice 133](#notice-133) |
-| `ignore@5.3.2` | MIT | [Notice 134](#notice-134) |
-| `inherits@2.0.4` | ISC | [Notice 135](#notice-135) |
-| `inline-style-prefixer@7.0.1` | MIT | [Notice 136](#notice-136) |
-| `invariant@2.2.4` | MIT | [Notice 113](#notice-113) |
-| `is-arrayish@0.3.4` | MIT | [Notice 137](#notice-137) |
-| `is-core-module@2.17.0` | MIT | [Notice 138](#notice-138) |
+| `hyphenate-style-name@1.1.0` | BSD-3-Clause | [Notice 130](#notice-130) |
+| `i18next@26.4.7` | MIT | [Notice 131](#notice-131) |
+| `ignore@5.3.2` | MIT | [Notice 132](#notice-132) |
+| `inherits@2.0.4` | ISC | [Notice 133](#notice-133) |
+| `inline-style-prefixer@7.0.1` | MIT | [Notice 134](#notice-134) |
+| `invariant@2.2.4` | MIT | [Notice 112](#notice-112) |
+| `is-arrayish@0.3.4` | MIT | [Notice 135](#notice-135) |
+| `is-core-module@2.17.0` | MIT | [Notice 136](#notice-136) |
 | `is-docker@2.2.1` | MIT | [Notice 50](#notice-50) |
 | `is-fullwidth-code-point@3.0.0` | MIT | [Notice 51](#notice-51) |
 | `is-number@7.0.0` | MIT | [Notice 65](#notice-65) |
 | `is-wsl@2.2.0` | MIT | [Notice 51](#notice-51) |
-| `isexe@2.0.0` | ISC | [Notice 139](#notice-139) |
+| `isexe@2.0.0` | ISC | [Notice 137](#notice-137) |
 | `jest-get-type@29.6.3` | MIT | [Notice 18](#notice-18) |
 | `jest-util@29.7.0` | MIT | [Notice 18](#notice-18) |
 | `jest-validate@29.7.0` | MIT | [Notice 18](#notice-18) |
 | `jest-worker@29.7.0` | MIT | [Notice 18](#notice-18) |
-| `jimp-compact@0.16.1` | MIT | [Notice 140](#notice-140) |
-| `js-tokens@4.0.0` | MIT | [Notice 141](#notice-141) |
-| `js-yaml@4.3.2` | MIT | [Notice 142](#notice-142) |
-| `jsc-safe-url@0.2.4` | 0BSD | [Notice 143](#notice-143) |
-| `jsesc@3.1.0` | MIT | [Notice 102](#notice-102) |
-| `json5@2.2.3` | MIT | [Notice 144](#notice-144) |
-| `kleur@3.0.3` | MIT | [Notice 145](#notice-145) |
-| `lan-network@0.2.1` | MIT | [Notice 146](#notice-146) |
+| `jimp-compact@0.16.1` | MIT | [Notice 138](#notice-138) |
+| `js-tokens@4.0.0` | MIT | [Notice 139](#notice-139) |
+| `js-yaml@4.3.2` | MIT | [Notice 140](#notice-140) |
+| `jsc-safe-url@0.2.4` | 0BSD | [Notice 141](#notice-141) |
+| `jsesc@3.1.0` | MIT | [Notice 101](#notice-101) |
+| `json5@2.2.3` | MIT | [Notice 142](#notice-142) |
+| `kleur@3.0.3` | MIT | [Notice 143](#notice-143) |
+| `lan-network@0.2.1` | MIT | [Notice 144](#notice-144) |
 | `leven@3.1.0` | MIT | [Notice 51](#notice-51) |
-| `lightningcss-darwin-arm64@1.33.0` | MPL-2.0 | [Notice 147](#notice-147) |
-| `lightningcss@1.33.0` | MPL-2.0 | [Notice 147](#notice-147) |
-| `linkify-it@4.0.1` | MIT | [Notice 148](#notice-148) |
-| `lodash.debounce@4.0.8` | MIT | [Notice 149](#notice-149) |
-| `lodash.throttle@4.1.1` | MIT | [Notice 149](#notice-149) |
+| `lightningcss-linux-x64-gnu@1.33.0` | MPL-2.0 | [Notice 145](#notice-145) |
+| `lightningcss-linux-x64-musl@1.33.0` | MPL-2.0 | [Notice 145](#notice-145) |
+| `lightningcss@1.33.0` | MPL-2.0 | [Notice 145](#notice-145) |
+| `linkify-it@4.0.1` | MIT | [Notice 146](#notice-146) |
+| `lodash.debounce@4.0.8` | MIT | [Notice 147](#notice-147) |
+| `lodash.throttle@4.1.1` | MIT | [Notice 147](#notice-147) |
 | `log-symbols@2.2.0` | MIT | [Notice 51](#notice-51) |
-| `loose-envify@1.4.0` | MIT | [Notice 150](#notice-150) |
-| `lru-cache@10.4.3` | ISC | [Notice 151](#notice-151) |
-| `lru-cache@11.5.3` | BlueOak-1.0.0 | [Notice 152](#notice-152) |
-| `lru-cache@5.1.1` | ISC | [Notice 139](#notice-139) |
-| `makeerror@1.0.12` | BSD-3-Clause | [Notice 153](#notice-153) |
-| `markdown-it@13.0.2` | MIT | [Notice 154](#notice-154) |
-| `mdurl@1.0.1` | MIT | [Notice 155](#notice-155) |
-| `memoize-one@5.2.1` | MIT | [Notice 156](#notice-156) |
-| `memoize-one@6.0.0` | MIT | [Notice 156](#notice-156) |
-| `merge-stream@2.0.0` | MIT | [Notice 157](#notice-157) |
-| `metro-babel-transformer@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro-cache-key@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro-cache@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro-config@0.87.1` | MIT | [Notice 158](#notice-158) |
-| `metro-core@0.87.1` | MIT | [Notice 159](#notice-159) |
-| `metro-file-map@0.87.1` | MIT | [Notice 160](#notice-160) |
-| `metro-minify-terser@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro-resolver@0.87.1` | MIT | [Notice 161](#notice-161) |
-| `metro-runtime@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro-source-map@0.87.1` | MIT | [Notice 162](#notice-162) |
-| `metro-symbolicate@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro-transform-plugins@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro-transform-worker@0.87.1` | MIT | [Notice 128](#notice-128) |
-| `metro@0.87.1` | MIT | [Notice 163](#notice-163) |
+| `loose-envify@1.4.0` | MIT | [Notice 148](#notice-148) |
+| `lru-cache@10.4.3` | ISC | [Notice 149](#notice-149) |
+| `lru-cache@5.1.1` | ISC | [Notice 137](#notice-137) |
+| `markdown-it@13.0.2` | MIT | [Notice 150](#notice-150) |
+| `mdurl@1.0.1` | MIT | [Notice 151](#notice-151) |
+| `memoize-one@5.2.1` | MIT | [Notice 152](#notice-152) |
+| `memoize-one@6.0.0` | MIT | [Notice 152](#notice-152) |
+| `merge-stream@2.0.0` | MIT | [Notice 153](#notice-153) |
+| `metro-babel-transformer@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-babel-transformer@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro-cache-key@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-cache-key@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro-cache@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-cache@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro-config@0.87.1` | MIT | [Notice 154](#notice-154) |
+| `metro-config@0.88.2` | MIT | [Notice 154](#notice-154) |
+| `metro-core@0.87.1` | MIT | [Notice 155](#notice-155) |
+| `metro-core@0.88.2` | MIT | [Notice 155](#notice-155) |
+| `metro-file-map@0.87.1` | MIT | [Notice 156](#notice-156) |
+| `metro-file-map@0.88.2` | MIT | [Notice 156](#notice-156) |
+| `metro-minify-terser@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-minify-terser@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro-resolver@0.87.1` | MIT | [Notice 157](#notice-157) |
+| `metro-resolver@0.88.2` | MIT | [Notice 157](#notice-157) |
+| `metro-runtime@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-runtime@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro-source-map@0.87.1` | MIT | [Notice 158](#notice-158) |
+| `metro-source-map@0.88.2` | MIT | [Notice 158](#notice-158) |
+| `metro-symbolicate@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-symbolicate@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro-transform-plugins@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-transform-plugins@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro-transform-worker@0.87.1` | MIT | [Notice 126](#notice-126) |
+| `metro-transform-worker@0.88.2` | MIT | [Notice 126](#notice-126) |
+| `metro@0.87.1` | MIT | [Notice 159](#notice-159) |
+| `metro@0.88.2` | MIT | [Notice 159](#notice-159) |
 | `micromatch@4.0.8` | MIT | [Notice 65](#notice-65) |
-| `mime-db@1.52.0` | MIT | [Notice 164](#notice-164) |
-| `mime-db@1.54.0` | MIT | [Notice 164](#notice-164) |
+| `mime-db@1.52.0` | MIT | [Notice 160](#notice-160) |
+| `mime-db@1.54.0` | MIT | [Notice 160](#notice-160) |
 | `mime-types@2.1.35` | MIT | [Notice 45](#notice-45) |
 | `mime-types@3.0.2` | MIT | [Notice 45](#notice-45) |
-| `mime@1.6.0` | MIT | [Notice 165](#notice-165) |
+| `mime@1.6.0` | MIT | [Notice 161](#notice-161) |
 | `mimic-fn@1.2.0` | MIT | [Notice 51](#notice-51) |
-| `minimatch@10.2.6` | BlueOak-1.0.0 | [Notice 166](#notice-166) |
-| `minipass@7.1.3` | BlueOak-1.0.0 | [Notice 152](#notice-152) |
-| `ms@2.0.0` | MIT | [Notice 167](#notice-167) |
-| `ms@2.1.3` | MIT | [Notice 168](#notice-168) |
+| `minimatch@10.2.6` | BlueOak-1.0.0 | [Notice 162](#notice-162) |
+| `ms@2.0.0` | MIT | [Notice 163](#notice-163) |
+| `ms@2.1.3` | MIT | [Notice 164](#notice-164) |
 | `multitars@1.0.2` | MIT | [Notice 1](#notice-1) |
-| `nanoid@3.3.20` | MIT | [Notice 169](#notice-169) |
-| `negotiator@0.6.3` | MIT | [Notice 170](#notice-170) |
-| `negotiator@0.6.4` | MIT | [Notice 170](#notice-170) |
-| `negotiator@1.1.0` | MIT | [Notice 170](#notice-170) |
-| `node-fetch@2.7.0` | MIT | [Notice 171](#notice-171) |
-| `node-forge@1.4.0` | (BSD-3-Clause OR GPL-2.0) | [Notice 172](#notice-172) |
-| `node-int64@0.4.0` | MIT | [Notice 173](#notice-173) |
-| `node-releases@2.0.59` | MIT | [Notice 174](#notice-174) |
-| `noxcturnal@0.1.4` | MIT | [Notice 175](#notice-175) |
-| `npm-package-arg@11.0.3` | ISC | [Notice 176](#notice-176) |
-| `nullthrows@1.1.1` | MIT | [Notice 177](#notice-177) |
-| `ob1@0.87.1` | MIT | [Notice 178](#notice-178) |
+| `nanoid@3.3.20` | MIT | [Notice 165](#notice-165) |
+| `negotiator@0.6.3` | MIT | [Notice 166](#notice-166) |
+| `negotiator@0.6.4` | MIT | [Notice 166](#notice-166) |
+| `negotiator@1.1.0` | MIT | [Notice 166](#notice-166) |
+| `node-fetch@2.7.0` | MIT | [Notice 167](#notice-167) |
+| `node-forge@1.4.0` | (BSD-3-Clause OR GPL-2.0) | [Notice 168](#notice-168) |
+| `node-int64@0.4.0` | MIT | [Notice 169](#notice-169) |
+| `node-releases@2.0.59` | MIT | [Notice 170](#notice-170) |
+| `noxcturnal@0.2.3` | MIT | [Notice 21](#notice-21) |
+| `npm-package-arg@11.0.3` | ISC | [Notice 171](#notice-171) |
+| `nullthrows@1.1.1` | MIT | [Notice 172](#notice-172) |
+| `ob1@0.87.1` | MIT | [Notice 173](#notice-173) |
+| `ob1@0.88.2` | MIT | [Notice 173](#notice-173) |
 | `object-assign@4.1.1` | MIT | [Notice 73](#notice-73) |
-| `on-finished@2.3.0` | MIT | [Notice 179](#notice-179) |
-| `on-finished@2.4.1` | MIT | [Notice 179](#notice-179) |
-| `on-headers@1.1.0` | MIT | [Notice 180](#notice-180) |
+| `on-finished@2.3.0` | MIT | [Notice 174](#notice-174) |
+| `on-finished@2.4.1` | MIT | [Notice 174](#notice-174) |
+| `on-headers@1.1.0` | MIT | [Notice 175](#notice-175) |
 | `onetime@2.0.1` | MIT | [Notice 73](#notice-73) |
 | `open@8.4.2` | MIT | [Notice 50](#notice-50) |
 | `ora@3.4.0` | MIT | [Notice 51](#notice-51) |
-| `parse-png@2.1.0` | MIT | [Notice 181](#notice-181) |
-| `parseurl@1.3.3` | MIT | [Notice 182](#notice-182) |
+| `parse-png@2.1.0` | MIT | [Notice 176](#notice-176) |
+| `parseurl@1.3.3` | MIT | [Notice 177](#notice-177) |
 | `path-key@3.1.1` | MIT | [Notice 51](#notice-51) |
-| `path-parse@1.0.7` | MIT | [Notice 183](#notice-183) |
-| `path-scurry@2.0.2` | BlueOak-1.0.0 | [Notice 152](#notice-152) |
-| `picocolors@1.1.1` | ISC | [Notice 184](#notice-184) |
-| `picomatch@2.3.2` | MIT | [Notice 185](#notice-185) |
-| `picomatch@4.0.7` | MIT | [Notice 185](#notice-185) |
-| `plist@3.1.1` | MIT | [Notice 186](#notice-186) |
-| `pngjs@3.4.0` | MIT | [Notice 187](#notice-187) |
-| `postcss-value-parser@4.2.0` | MIT | [Notice 188](#notice-188) |
-| `postcss@8.5.30` | MIT | [Notice 189](#notice-189) |
+| `path-parse@1.0.7` | MIT | [Notice 178](#notice-178) |
+| `picocolors@1.1.1` | ISC | [Notice 179](#notice-179) |
+| `picomatch@2.3.2` | MIT | [Notice 180](#notice-180) |
+| `picomatch@4.0.7` | MIT | [Notice 180](#notice-180) |
+| `plist@3.1.1` | MIT | [Notice 181](#notice-181) |
+| `pngjs@3.4.0` | MIT | [Notice 182](#notice-182) |
+| `postcss-value-parser@4.2.0` | MIT | [Notice 183](#notice-183) |
+| `postcss@8.5.30` | MIT | [Notice 184](#notice-184) |
 | `pretty-format@29.7.0` | MIT | [Notice 18](#notice-18) |
-| `proc-log@4.2.0` | ISC | [Notice 190](#notice-190) |
-| `progress@2.0.3` | MIT | [Notice 191](#notice-191) |
-| `promise@7.3.1` | MIT | [Notice 192](#notice-192) |
-| `promise@8.3.0` | MIT | [Notice 192](#notice-192) |
-| `prompts@2.4.2` | MIT | [Notice 193](#notice-193) |
-| `prop-types@15.8.1` | MIT | [Notice 113](#notice-113) |
-| `punycode@2.3.1` | MIT | [Notice 102](#notice-102) |
-| `range-parser@1.2.1` | MIT | [Notice 194](#notice-194) |
-| `react-devtools-core@6.1.5` | MIT | [Notice 195](#notice-195) |
+| `proc-log@4.2.0` | ISC | [Notice 185](#notice-185) |
+| `progress@2.0.3` | MIT | [Notice 186](#notice-186) |
+| `promise@7.3.1` | MIT | [Notice 187](#notice-187) |
+| `promise@8.3.0` | MIT | [Notice 187](#notice-187) |
+| `prompts@2.4.2` | MIT | [Notice 188](#notice-188) |
+| `prop-types@15.8.1` | MIT | [Notice 112](#notice-112) |
+| `punycode@2.3.1` | MIT | [Notice 101](#notice-101) |
+| `range-parser@1.2.1` | MIT | [Notice 189](#notice-189) |
+| `react-devtools-core@6.1.5` | MIT | [Notice 190](#notice-190) |
 | `react-dom@19.3.0` | MIT | [Notice 18](#notice-18) |
-| `react-fast-compare@3.2.2` | MIT | [Notice 196](#notice-196) |
-| `react-freeze@1.0.4` | MIT | [Notice 197](#notice-197) |
-| `react-i18next@17.0.20` | MIT | [Notice 198](#notice-198) |
+| `react-fast-compare@3.2.2` | MIT | [Notice 191](#notice-191) |
+| `react-freeze@1.0.4` | MIT | [Notice 192](#notice-192) |
+| `react-i18next@17.0.20` | MIT | [Notice 193](#notice-193) |
 | `react-is@16.13.1` | MIT | [Notice 57](#notice-57) |
 | `react-is@18.3.1` | MIT | [Notice 57](#notice-57) |
 | `react-is@19.3.1` | MIT | [Notice 18](#notice-18) |
-| `react-native-drawer-layout@4.2.12` | MIT | [Notice 199](#notice-199) |
-| `react-native-fit-image@1.5.5` | Beerware | [Notice 200](#notice-200) |
-| `react-native-gesture-handler@3.4.0` | MIT | [Notice 201](#notice-201) |
-| `react-native-is-edge-to-edge@1.3.1` | MIT | [Notice 202](#notice-202) |
-| `react-native-reanimated@4.7.1` | MIT | [Notice 201](#notice-201) |
-| `react-native-safe-area-context@5.10.1` | MIT | [Notice 203](#notice-203) |
-| `react-native-screens@4.30.0` | MIT | [Notice 204](#notice-204) |
-| `react-native-web@0.21.4` | MIT | [Notice 205](#notice-205) |
-| `react-native-worklets@0.13.0` | MIT | [Notice 206](#notice-206) |
-| `react-native@0.88.0` | MIT | [Notice 18](#notice-18) |
+| `react-native-drawer-layout@4.2.12` | MIT | [Notice 194](#notice-194) |
+| `react-native-fit-image@1.5.5` | Beerware | [Notice 195](#notice-195) |
+| `react-native-gesture-handler@3.4.0` | MIT | [Notice 196](#notice-196) |
+| `react-native-is-edge-to-edge@1.3.1` | MIT | [Notice 197](#notice-197) |
+| `react-native-reanimated@4.7.1` | MIT | [Notice 196](#notice-196) |
+| `react-native-safe-area-context@5.11.1` | MIT | [Notice 198](#notice-198) |
+| `react-native-screens@4.31.0` | MIT | [Notice 199](#notice-199) |
+| `react-native-web@0.21.4` | MIT | [Notice 200](#notice-200) |
+| `react-native-worklets@0.13.0` | MIT | [Notice 201](#notice-201) |
+| `react-native@0.88.2` | MIT | [Notice 18](#notice-18) |
 | `react-refresh@0.14.2` | MIT | [Notice 57](#notice-57) |
 | `react@19.3.0` | MIT | [Notice 18](#notice-18) |
-| `regenerate-unicode-properties@10.3.0` | MIT | [Notice 102](#notice-102) |
-| `regenerate@1.5.0` | MIT | [Notice 102](#notice-102) |
-| `regenerator-runtime@0.13.11` | MIT | [Notice 207](#notice-207) |
-| `regexpu-core@6.5.3` | MIT | [Notice 102](#notice-102) |
-| `regjsgen@0.8.0` | MIT | [Notice 208](#notice-208) |
-| `regjsparser@0.13.4` | BSD-2-Clause | [Notice 209](#notice-209) |
-| `require-directory@2.1.1` | MIT | [Notice 210](#notice-210) |
+| `regenerate-unicode-properties@10.3.0` | MIT | [Notice 101](#notice-101) |
+| `regenerate@1.5.0` | MIT | [Notice 101](#notice-101) |
+| `regenerator-runtime@0.13.11` | MIT | [Notice 202](#notice-202) |
+| `regexpu-core@6.5.3` | MIT | [Notice 101](#notice-101) |
+| `regjsgen@0.8.0` | MIT | [Notice 203](#notice-203) |
+| `regjsparser@0.13.4` | BSD-2-Clause | [Notice 204](#notice-204) |
+| `require-directory@2.1.1` | MIT | [Notice 205](#notice-205) |
 | `resolve-from@5.0.0` | MIT | [Notice 51](#notice-51) |
-| `resolve-workspace-root@2.0.1` | MIT | [Notice 211](#notice-211) |
-| `resolve@1.22.13` | MIT | [Notice 212](#notice-212) |
+| `resolve-workspace-root@2.0.1` | MIT | [Notice 206](#notice-206) |
+| `resolve@1.22.13` | MIT | [Notice 207](#notice-207) |
 | `restore-cursor@2.0.0` | MIT | [Notice 73](#notice-73) |
-| `safe-buffer@5.2.1` | MIT | [Notice 213](#notice-213) |
+| `safe-buffer@5.2.1` | MIT | [Notice 208](#notice-208) |
 | `sandbox-cli-detector@0.2.0` | MIT | [Notice 48](#notice-48) |
-| `sax@1.6.1` | BlueOak-1.0.0 | [Notice 152](#notice-152) |
+| `sax@1.6.1` | BlueOak-1.0.0 | [Notice 209](#notice-209) |
 | `scheduler@0.28.0` | MIT | [Notice 18](#notice-18) |
-| `semver@6.3.1` | ISC | [Notice 139](#notice-139) |
-| `semver@7.8.5` | ISC | [Notice 139](#notice-139) |
-| `send@0.19.2` | MIT | [Notice 214](#notice-214) |
+| `semver@6.3.1` | ISC | [Notice 137](#notice-137) |
+| `semver@7.8.5` | ISC | [Notice 137](#notice-137) |
+| `send@0.19.2` | MIT | [Notice 210](#notice-210) |
 | `serialize-error@2.1.0` | MIT | [Notice 73](#notice-73) |
-| `serve-static@1.16.3` | MIT | [Notice 215](#notice-215) |
+| `serve-static@1.16.3` | MIT | [Notice 211](#notice-211) |
 | `server-only@0.0.1` | MIT | **UNRESOLVED — no complete notice in installed package** |
-| `setimmediate@1.0.5` | MIT | [Notice 216](#notice-216) |
-| `setprototypeof@1.2.0` | ISC | [Notice 217](#notice-217) |
-| `sf-symbols-typescript@2.2.0` | MIT | [Notice 218](#notice-218) |
-| `shebang-command@2.0.0` | MIT | [Notice 181](#notice-181) |
+| `setimmediate@1.0.5` | MIT | [Notice 212](#notice-212) |
+| `setprototypeof@1.2.0` | ISC | [Notice 213](#notice-213) |
+| `sf-symbols-typescript@2.2.0` | MIT | [Notice 214](#notice-214) |
+| `shebang-command@2.0.0` | MIT | [Notice 176](#notice-176) |
 | `shebang-regex@3.0.0` | MIT | [Notice 51](#notice-51) |
-| `shell-quote@1.12.0` | MIT | [Notice 219](#notice-219) |
-| `signal-exit@3.0.7` | ISC | [Notice 220](#notice-220) |
-| `simple-plist@1.3.1` | MIT | [Notice 221](#notice-221) |
-| `simple-swizzle@0.2.4` | MIT | [Notice 222](#notice-222) |
-| `sisteransi@1.0.5` | MIT | [Notice 193](#notice-193) |
-| `slugify@1.6.9` | MIT | [Notice 223](#notice-223) |
-| `source-map-js@1.2.2` | BSD-3-Clause | [Notice 224](#notice-224) |
-| `source-map-support@0.5.21` | MIT | [Notice 225](#notice-225) |
-| `source-map@0.5.7` | BSD-3-Clause | [Notice 224](#notice-224) |
-| `source-map@0.6.1` | BSD-3-Clause | [Notice 224](#notice-224) |
-| `stackframe@1.3.4` | MIT | [Notice 105](#notice-105) |
-| `stacktrace-parser@0.1.11` | MIT | [Notice 226](#notice-226) |
-| `standard-navigation@0.0.5` | MIT | [Notice 227](#notice-227) |
-| `statuses@1.5.0` | MIT | [Notice 228](#notice-228) |
-| `statuses@2.0.2` | MIT | [Notice 228](#notice-228) |
-| `stream-buffers@2.2.0` | Unlicense | [Notice 229](#notice-229) |
+| `shell-quote@1.12.0` | MIT | [Notice 215](#notice-215) |
+| `signal-exit@3.0.7` | ISC | [Notice 216](#notice-216) |
+| `simple-plist@1.3.1` | MIT | [Notice 217](#notice-217) |
+| `simple-swizzle@0.2.4` | MIT | [Notice 218](#notice-218) |
+| `sisteransi@1.0.5` | MIT | [Notice 188](#notice-188) |
+| `slugify@1.6.9` | MIT | [Notice 219](#notice-219) |
+| `source-map-js@1.2.2` | BSD-3-Clause | [Notice 220](#notice-220) |
+| `source-map-support@0.5.21` | MIT | [Notice 221](#notice-221) |
+| `source-map@0.5.7` | BSD-3-Clause | [Notice 220](#notice-220) |
+| `source-map@0.6.1` | BSD-3-Clause | [Notice 220](#notice-220) |
+| `stackframe@1.3.4` | MIT | [Notice 104](#notice-104) |
+| `stacktrace-parser@0.1.11` | MIT | [Notice 222](#notice-222) |
+| `standard-navigation@0.0.5` | MIT | [Notice 223](#notice-223) |
+| `statuses@1.5.0` | MIT | [Notice 224](#notice-224) |
+| `statuses@2.0.2` | MIT | [Notice 224](#notice-224) |
+| `stream-buffers@2.2.0` | Unlicense | [Notice 225](#notice-225) |
 | `string-width@4.2.3` | MIT | [Notice 51](#notice-51) |
 | `strip-ansi@5.2.0` | MIT | [Notice 51](#notice-51) |
 | `strip-ansi@6.0.1` | MIT | [Notice 51](#notice-51) |
-| `structured-headers@0.4.1` | MIT | [Notice 230](#notice-230) |
-| `styleq@0.1.3` | MIT | [Notice 231](#notice-231) |
+| `structured-headers@0.4.1` | MIT | [Notice 226](#notice-226) |
+| `styleq@0.1.3` | MIT | [Notice 227](#notice-227) |
 | `supports-color@5.5.0` | MIT | [Notice 51](#notice-51) |
 | `supports-color@7.2.0` | MIT | [Notice 51](#notice-51) |
 | `supports-color@8.1.1` | MIT | [Notice 50](#notice-50) |
-| `supports-hyperlinks@2.3.0` | MIT | [Notice 232](#notice-232) |
-| `supports-preserve-symlinks-flag@1.0.0` | MIT | [Notice 233](#notice-233) |
+| `supports-hyperlinks@2.3.0` | MIT | [Notice 228](#notice-228) |
+| `supports-preserve-symlinks-flag@1.0.0` | MIT | [Notice 229](#notice-229) |
 | `terminal-link@2.1.1` | MIT | [Notice 51](#notice-51) |
-| `terser@5.51.2` | BSD-2-Clause | [Notice 234](#notice-234) |
-| `throat@5.0.0` | MIT | [Notice 235](#notice-235) |
-| `tinyglobby@0.2.17` | MIT | [Notice 236](#notice-236) |
-| `tmpl@1.0.5` | BSD-3-Clause | [Notice 153](#notice-153) |
-| `to-regex-range@5.0.1` | MIT | [Notice 237](#notice-237) |
-| `toidentifier@1.0.1` | MIT | [Notice 238](#notice-238) |
+| `terser@5.51.2` | BSD-2-Clause | [Notice 230](#notice-230) |
+| `throat@5.0.0` | MIT | [Notice 231](#notice-231) |
+| `tinyglobby@0.2.17` | MIT | [Notice 232](#notice-232) |
+| `to-regex-range@5.0.1` | MIT | [Notice 233](#notice-233) |
+| `toidentifier@1.0.1` | MIT | [Notice 234](#notice-234) |
 | `toqr@0.1.1` | MIT | [Notice 1](#notice-1) |
 | `tr46@0.0.3` | MIT | **UNRESOLVED — no complete notice in installed package** |
-| `type-fest@0.21.3` | (MIT OR CC0-1.0) | [Notice 239](#notice-239) |
+| `type-fest@0.21.3` | (MIT OR CC0-1.0) | [Notice 235](#notice-235) |
 | `type-fest@0.7.1` | (MIT OR CC0-1.0) | [Notice 51](#notice-51) |
-| `typescript@6.0.3` | Apache-2.0 | [Notice 240](#notice-240) |
-| `ua-parser-js@1.0.41` | MIT | [Notice 241](#notice-241) |
-| `uc.micro@1.0.6` | MIT | [Notice 102](#notice-102) |
-| `undici-types@8.9.0` | MIT | [Notice 242](#notice-242) |
-| `unicode-canonical-property-names-ecmascript@2.0.1` | MIT | [Notice 102](#notice-102) |
-| `unicode-match-property-ecmascript@2.0.0` | MIT | [Notice 102](#notice-102) |
-| `unicode-match-property-value-ecmascript@2.2.1` | MIT | [Notice 102](#notice-102) |
-| `unicode-property-aliases-ecmascript@2.2.0` | MIT | [Notice 102](#notice-102) |
-| `unpipe@1.0.0` | MIT | [Notice 243](#notice-243) |
-| `update-browserslist-db@1.3.4` | MIT | [Notice 244](#notice-244) |
-| `use-latest-callback@0.2.6` | MIT | [Notice 245](#notice-245) |
+| `typescript@6.0.3` | Apache-2.0 | [Notice 236](#notice-236) |
+| `ua-parser-js@1.0.41` | MIT | [Notice 237](#notice-237) |
+| `uc.micro@1.0.6` | MIT | [Notice 101](#notice-101) |
+| `undici-types@8.9.0` | MIT | [Notice 238](#notice-238) |
+| `unicode-canonical-property-names-ecmascript@2.0.1` | MIT | [Notice 101](#notice-101) |
+| `unicode-match-property-ecmascript@2.0.0` | MIT | [Notice 101](#notice-101) |
+| `unicode-match-property-value-ecmascript@2.2.1` | MIT | [Notice 101](#notice-101) |
+| `unicode-property-aliases-ecmascript@2.2.0` | MIT | [Notice 101](#notice-101) |
+| `unpipe@1.0.0` | MIT | [Notice 239](#notice-239) |
+| `update-browserslist-db@1.3.4` | MIT | [Notice 240](#notice-240) |
+| `use-latest-callback@0.2.6` | MIT | [Notice 241](#notice-241) |
 | `use-sync-external-store@1.7.0` | MIT | [Notice 18](#notice-18) |
-| `utils-merge@1.0.1` | MIT | [Notice 246](#notice-246) |
-| `uuid@7.0.3` | MIT | [Notice 247](#notice-247) |
-| `validate-npm-package-name@5.0.1` | ISC | [Notice 248](#notice-248) |
-| `vary@1.1.2` | MIT | [Notice 249](#notice-249) |
-| `vlq@1.0.1` | MIT | [Notice 250](#notice-250) |
-| `walker@1.0.8` | Apache-2.0 | [Notice 251](#notice-251) |
-| `warn-once@0.1.1` | MIT | [Notice 252](#notice-252) |
-| `wcwidth@1.0.1` | MIT | [Notice 253](#notice-253) |
-| `webidl-conversions@3.0.1` | BSD-2-Clause | [Notice 254](#notice-254) |
-| `whatwg-fetch@3.6.20` | MIT | [Notice 255](#notice-255) |
-| `whatwg-url-minimum@0.2.0` | MIT | [Notice 256](#notice-256) |
-| `whatwg-url@5.0.0` | MIT | [Notice 257](#notice-257) |
-| `which@2.0.2` | ISC | [Notice 139](#notice-139) |
+| `utils-merge@1.0.1` | MIT | [Notice 242](#notice-242) |
+| `validate-npm-package-name@5.0.1` | ISC | [Notice 243](#notice-243) |
+| `vary@1.1.2` | MIT | [Notice 244](#notice-244) |
+| `vlq@1.0.1` | MIT | [Notice 245](#notice-245) |
+| `warn-once@0.1.1` | MIT | [Notice 246](#notice-246) |
+| `wcwidth@1.0.1` | MIT | [Notice 247](#notice-247) |
+| `webidl-conversions@3.0.1` | BSD-2-Clause | [Notice 248](#notice-248) |
+| `whatwg-fetch@3.6.20` | MIT | [Notice 249](#notice-249) |
+| `whatwg-url-minimum@0.2.0` | MIT | [Notice 250](#notice-250) |
+| `whatwg-url@5.0.0` | MIT | [Notice 251](#notice-251) |
+| `which@2.0.2` | ISC | [Notice 137](#notice-137) |
 | `wrap-ansi@7.0.0` | MIT | [Notice 50](#notice-50) |
-| `ws@7.5.13` | MIT | [Notice 258](#notice-258) |
-| `ws@8.22.0` | MIT | [Notice 259](#notice-259) |
-| `xcode@3.0.1` | Apache-2.0 | [Notice 260](#notice-260) |
-| `xml2js@0.6.0` | MIT | [Notice 261](#notice-261) |
-| `xmlbuilder@11.0.1` | MIT | [Notice 262](#notice-262) |
-| `xmlbuilder@15.1.1` | MIT | [Notice 262](#notice-262) |
-| `y18n@5.0.8` | ISC | [Notice 263](#notice-263) |
-| `yallist@3.1.1` | ISC | [Notice 139](#notice-139) |
-| `yargs-parser@21.1.1` | ISC | [Notice 264](#notice-264) |
-| `yargs@17.7.3` | MIT | [Notice 265](#notice-265) |
-| `zod@3.25.76` | MIT | [Notice 266](#notice-266) |
+| `ws@7.5.13` | MIT | [Notice 252](#notice-252) |
+| `ws@8.22.0` | MIT | [Notice 253](#notice-253) |
+| `xcode@4.0.0` | Apache-2.0 | [Notice 254](#notice-254) |
+| `xml2js@0.6.0` | MIT | [Notice 255](#notice-255) |
+| `xmlbuilder@11.0.1` | MIT | [Notice 256](#notice-256) |
+| `xmlbuilder@15.1.1` | MIT | [Notice 256](#notice-256) |
+| `y18n@5.0.8` | ISC | [Notice 257](#notice-257) |
+| `yallist@3.1.1` | ISC | [Notice 137](#notice-137) |
+| `yargs-parser@21.1.1` | ISC | [Notice 258](#notice-258) |
+| `yargs@17.7.3` | MIT | [Notice 259](#notice-259) |
 
 ## Full notices
 
@@ -797,42 +817,44 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Notice 7
 
-- `@expo/cli@58.1.11` — Installed package license text
-- `@expo/config-plugins@58.0.9` — Installed package license text
-- `@expo/config@58.0.6` — Installed package license text
+- `@expo/cli@58.1.25` — Installed package license text
+- `@expo/config-plugins@58.0.14` — Installed package license text
+- `@expo/config@58.0.13` — Installed package license text
 - `@expo/devtools@58.0.2` — Installed package license text
 - `@expo/dom-webview@58.0.2` — Installed package license text
-- `@expo/fingerprint@0.21.5` — Installed package license text
-- `@expo/image-utils@0.12.5` — Installed package license text
-- `@expo/inline-modules@0.2.6` — Installed package license text
+- `@expo/fingerprint@0.22.0` — Installed package license text
+- `@expo/image-utils@0.12.7` — Installed package license text
+- `@expo/inline-modules@0.2.11` — Installed package license text
 - `@expo/json-file@11.2.1` — Installed package license text
-- `@expo/local-build-cache-provider@58.0.6` — Installed package license text
+- `@expo/local-build-cache-provider@58.0.13` — Installed package license text
 - `@expo/log-box-utils@58.0.2` — Installed package license text
-- `@expo/log-box@58.0.12` — Installed package license text
-- `@expo/metro-config@58.0.14` — Installed package license text
-- `@expo/metro-file-map@58.0.5` — Installed package license text
-- `@expo/metro-runtime@58.0.14` — Installed package license text
+- `@expo/log-box@58.0.16` — Installed package license text
+- `@expo/metro-config@58.0.27` — Installed package license text
+- `@expo/metro-file-map@58.0.10` — Installed package license text
+- `@expo/metro-runtime@58.0.19` — Installed package license text
+- `@expo/modules-macros-linux-x64@0.33.0` — Installed package license text
 - `@expo/osascript@2.8.1` — Installed package license text
 - `@expo/package-manager@1.14.2` — Installed package license text
-- `@expo/plist@0.10.1` — Installed package license text
-- `@expo/prebuild-config@58.0.14` — Installed package license text
-- `@expo/router-server@58.0.14` — Installed package license text
-- `babel-preset-expo@58.0.17` — Installed package license text
-- `expo-asset@58.0.16` — Installed package license text
-- `expo-constants@58.0.12` — Installed package license text
-- `expo-file-system@58.0.9` — Installed package license text
-- `expo-font@58.0.8` — Installed package license text
-- `expo-glass-effect@58.0.4` — Installed package license text
-- `expo-keep-awake@58.0.3` — Installed package license text
-- `expo-linking@58.0.13` — Installed package license text
-- `expo-modules-autolinking@58.0.13` — Installed package license text
-- `expo-modules-core@58.0.22` — Installed package license text
-- `expo-modules-jsi@58.0.15` — Installed package license text
-- `expo-modules-macros@0.20.0` — Installed package license text
-- `expo-server@58.0.5` — Installed package license text
-- `expo-status-bar@58.0.3` — Installed package license text
-- `expo-system-ui@58.0.6` — Installed package license text
-- `expo@58.0.14` — Installed package license text
+- `@expo/plist@0.10.2` — Installed package license text
+- `@expo/prebuild-config@58.0.21` — Installed package license text
+- `@expo/router-server@58.0.27` — Installed package license text
+- `babel-preset-expo@58.0.30` — Installed package license text
+- `expo-asset@58.0.21` — Installed package license text
+- `expo-constants@58.0.16` — Installed package license text
+- `expo-file-system@58.0.18` — Installed package license text
+- `expo-font@58.0.12` — Installed package license text
+- `expo-glass-effect@58.0.6` — Installed package license text
+- `expo-keep-awake@58.0.4` — Installed package license text
+- `expo-linking@58.0.17` — Installed package license text
+- `expo-modules-autolinking@58.1.0` — Installed package license text
+- `expo-modules-cli@0.5.0` — Installed package license text
+- `expo-modules-core@58.2.2` — Installed package license text
+- `expo-modules-jsi@58.0.24` — Installed package license text
+- `expo-modules-macros@0.33.0` — Installed package license text
+- `expo-server@58.1.1` — Installed package license text
+- `expo-status-bar@58.0.6` — Installed package license text
+- `expo-system-ui@58.0.7` — Installed package license text
+- `expo@58.1.3` — Installed package license text
 
 ````text
 The MIT License (MIT)
@@ -918,7 +940,7 @@ SOFTWARE.
 
 ### Notice 10
 
-- `@expo/env@2.5.2` — Installed package license text
+- `@expo/env@2.6.0` — Installed package license text
 - `@expo/platforms@58.0.1` — Installed package license text
 
 ````text
@@ -947,7 +969,7 @@ SOFTWARE.
 
 ### Notice 11
 
-- `@expo/metro@58.0.0` — Installed package license text
+- `@expo/metro@58.1.1` — Installed package license text
 
 ````text
 MIT License
@@ -976,10 +998,10 @@ SOFTWARE.
 
 ### Notice 12
 
-- `@expo/require-utils@58.0.4` — Installed package license text
-- `@expo/schema-utils@58.0.2` — Installed package license text
+- `@expo/require-utils@58.0.6` — Installed package license text
+- `@expo/schema-utils@58.0.3` — Installed package license text
 - `@expo/sdk-runtime-versions@1.0.1` — Installed package license text
-- `@expo/ws-tunnel@2.0.1` — Installed package license text
+- `@expo/ws-tunnel@2.1.2` — Installed package license text
 
 ````text
 The MIT License (MIT)
@@ -1063,12 +1085,96 @@ SOFTWARE.
 
 ### Notice 15
 
-- `@expo/ui@58.0.20` — Installed package license text
+- `@expo/ui@58.1.2` — Installed package license text
 
 ````text
-# @expo/ui
+<p>
+  <a href="https://docs.expo.dev/versions/latest/sdk/ui/">
+    <img
+      src="../../.github/resources/expo-ui.svg"
+      alt="expo-ui"
+      height="64" />
+  </a>
+</p>
 
-A collection of UI components by Expo.
+A set of native input components that let you build interfaces with Jetpack Compose on Android and SwiftUI on iOS, from React.
+
+## Main features
+
+- Real native components. Jetpack Compose on Android, SwiftUI on iOS — not reimplementations.
+- The JavaScript API mirrors the native API. Component, prop, and event names match the platform.
+- Three tiers, so you can pick how much platform detail you want to handle.
+- Modifiers stay modifiers, from `@expo/ui/swift-ui/modifiers` and `@expo/ui/jetpack-compose/modifiers`.
+
+## The three tiers
+
+### Platform (low-level)
+
+```js
+import { ... } from '@expo/ui/swift-ui';
+import { ... } from '@expo/ui/jetpack-compose';
+```
+
+One export per platform, each mapping directly onto the underlying native component. Use these when you want the full SwiftUI or Jetpack Compose surface and are willing to write a `.ios` and `.android` file.
+
+### Universal
+
+```js
+import { ... } from '@expo/ui';
+```
+
+Cross-platform components that run on Android, iOS, and web from one source. Each one is built on top of the platform tier — a universal `Switch` renders a SwiftUI `Toggle` on iOS and a Jetpack Compose `Switch` on Android — so you write once and still get the native experience. This is the tier to start with.
+
+### Drop-in replacements
+
+```js
+import { ... } from '@expo/ui/community/...';
+```
+
+API-compatible replacements for popular React Native community libraries, backed by the same native components. Swapping the import is usually the whole migration.
+
+| Replaces                                            | Import from                            |
+| --------------------------------------------------- | -------------------------------------- |
+| `@gorhom/bottom-sheet`                              | `@expo/ui/community/bottom-sheet`      |
+| `@react-native-community/datetimepicker`            | `@expo/ui/community/datetime-picker`   |
+| `@react-native-community/slider`                    | `@expo/ui/community/slider`            |
+| `@react-native-masked-view/masked-view`             | `@expo/ui/community/masked-view`       |
+| `@react-native-menu/menu`                           | `@expo/ui/community/menu`              |
+| `@react-native-picker/picker`                       | `@expo/ui/community/picker`            |
+| `@react-native-segmented-control/segmented-control` | `@expo/ui/community/segmented-control` |
+| `react-native-pager-view`                           | `@expo/ui/community/pager-view`        |
+
+# API documentation
+
+- [Documentation for the latest stable release](https://docs.expo.dev/versions/latest/sdk/ui/)
+
+# Installation in managed Expo projects
+
+For [managed](https://docs.expo.dev/archive/managed-vs-bare/) Expo projects, follow the installation instructions in the [API documentation for the latest stable release](https://docs.expo.dev/versions/latest/sdk/ui/).
+
+# Installation in bare React Native projects
+
+For bare React Native projects, you must ensure that you have [installed and configured the `expo` package](https://docs.expo.dev/bare/installing-expo-modules/) before continuing.
+
+### Add the package to your npm dependencies
+
+```
+npx expo install @expo/ui
+```
+
+### Configure for iOS
+
+Run `npx pod-install` after installing the npm package.
+
+### Configure for Android
+
+No additional setup necessary.
+
+# Contributing
+
+Contributions are very welcome! Please refer to guidelines described in the [contributing guide](https://github.com/expo/expo#contributing).
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for notes specific to this package.
 ````
 
 ### Notice 16
@@ -1136,7 +1242,7 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 - `pretty-format@29.7.0` — Installed package license text
 - `react-dom@19.3.0` — Installed package license text
 - `react-is@19.3.1` — Installed package license text
-- `react-native@0.88.0` — Installed package license text
+- `react-native@0.88.2` — Installed package license text
 - `react@19.3.0` — Installed package license text
 - `scheduler@0.28.0` — Installed package license text
 - `use-sync-external-store@1.7.0` — Installed package license text
@@ -1223,12 +1329,34 @@ SOFTWARE.
 
 ### Notice 21
 
-- `@noxcturnal/noxcturnal-darwin-arm64@0.1.4` — Installed package license text
+- `@noxcturnal/noxcturnal-linux-x64-gnu@0.2.3` — Installed package license text
+- `noxcturnal@0.2.3` — Installed package license text
 
 ````text
-# `@noxcturnal/noxcturnal-darwin-arm64`
+The MIT License (MIT)
 
-This is the **aarch64-apple-darwin** binary for `noxcturnal`
+Copyright (c) Meta Platforms, Inc. and affiliates.
+Copyright (c) 2026-present VoidZero Inc. & Contributors
+Copyright (c) 2023 Boshen
+Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ````
 
 ### Notice 22
@@ -1305,35 +1433,7 @@ SOFTWARE.
 
 ### Notice 24
 
-- `@react-native-masked-view/masked-view@0.3.2` — Installed package license text
-
-````text
-MIT License
-
-Copyright (c) 2015-present, Facebook, Inc.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-````
-
-### Notice 25
-
-- `@react-native/asset-utils@0.88.0` — Installed package license text
+- `@react-native/asset-utils@0.88.2` — Installed package license text
 
 ````text
 # @react-native/asset-utils
@@ -1361,9 +1461,10 @@ import {
 | `drawableFileTypes` | `Set<string>` | Asset types that map to a `drawable-*` folder |
 ````
 
-### Notice 26
+### Notice 25
 
 - `@react-native/babel-plugin-codegen@0.88.0` — Installed package license text
+- `@react-native/babel-plugin-codegen@0.88.2` — Installed package license text
 
 ````text
 # @react-native/babel-plugin-codegen
@@ -1376,7 +1477,7 @@ import {
 Babel plugin that generates native module and view manager binding code for React Native, powered by [`@react-native/codegen`](https://www.npmjs.com/package/@react-native/codegen).
 ````
 
-### Notice 27
+### Notice 26
 
 - `@react-native/babel-preset@0.88.0` — Installed package license text
 
@@ -1423,9 +1524,10 @@ Then, create a file called `babel.config.js` in your project's root directory. T
 You can further customize your Babel configuration by specifying plugins and other options. See [Babel's `babel.config.js` documentation](https://babeljs.io/docs/en/config-files/) to learn more.
 ````
 
-### Notice 28
+### Notice 27
 
 - `@react-native/codegen@0.88.0` — Installed package license text
+- `@react-native/codegen@0.88.2` — Installed package license text
 
 ````text
 # @react-native/codegen
@@ -1438,9 +1540,9 @@ You can further customize your Babel configuration by specifying plugins and oth
 Code generation tools for React Native. Parses TypeScript and Flow NativeModule and Component specs and generates the native binding code used by the New Architecture.
 ````
 
-### Notice 29
+### Notice 28
 
-- `@react-native/community-cli-plugin@0.88.0` — Installed package license text
+- `@react-native/community-cli-plugin@0.88.2` — Installed package license text
 
 ````text
 # @react-native/community-cli-plugin
@@ -1567,9 +1669,9 @@ npx @react-native-community/cli spm [action] [options]
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ````
 
-### Notice 30
+### Notice 29
 
-- `@react-native/debugger-frontend@0.88.0` — Installed package license text
+- `@react-native/debugger-frontend@0.88.2` — Installed package license text
 
 ````text
 # @react-native/debugger-frontend
@@ -1614,9 +1716,9 @@ By default, this will clone and build from [react/react-native-devtools-frontend
 The updated files are committed on completion, with a generated summary and changelog of the synced revisions.
 ````
 
-### Notice 31
+### Notice 30
 
-- `@react-native/debugger-shell@0.88.0` — Installed package license text
+- `@react-native/debugger-shell@0.88.2` — Installed package license text
 
 ````text
 # @react-native/debugger-shell
@@ -1637,9 +1739,9 @@ Relying on hosted mode presents a variety of UX issues in the debugging workflow
 Electron is a tried-and-tested framework for the *specific* task of embedding a Chromium browser in a portable, customized shell. As a rule we'll hold a high bar for performance and reliability, and we'll only add features to the shell if they are strictly necessary to complement the DevTools frontend's built-in capabilities.
 ````
 
-### Notice 32
+### Notice 31
 
-- `@react-native/dev-middleware@0.88.0` — Installed package license text
+- `@react-native/dev-middleware@0.88.2` — Installed package license text
 
 ````text
 # @react-native/dev-middleware
@@ -1750,9 +1852,9 @@ The shell is powered by a separate binary that is downloaded and cached in the b
 Changes to this package can be made locally and tested against the `rn-tester` app, per the [Contributing guide](https://reactnative.dev/contributing/overview#contributing-code). During development, this package is automatically run from source with no build step.
 ````
 
-### Notice 33
+### Notice 32
 
-- `@react-native/gradle-plugin@0.88.0` — Installed package license text
+- `@react-native/gradle-plugin@0.88.2` — Installed package license text
 
 ````text
 # @react-native/gradle-plugin
@@ -1765,9 +1867,10 @@ Changes to this package can be made locally and tested against the `rn-tester` a
 Gradle plugin used to build and configure React Native applications for Android. It is applied automatically by apps created from the React Native template.
 ````
 
-### Notice 34
+### Notice 33
 
 - `@react-native/js-polyfills@0.88.0` — Installed package license text
+- `@react-native/js-polyfills@0.88.2` — Installed package license text
 
 ````text
 # @react-native/js-polyfills
@@ -1782,7 +1885,7 @@ Gradle plugin used to build and configure React Native applications for Android.
 JavaScript environment polyfills set up by React Native at startup (e.g. `Promise`, timers, and other runtime globals).
 ````
 
-### Notice 35
+### Notice 34
 
 - `@react-native/metro-babel-transformer@0.88.0` — Installed package license text
 
@@ -1797,7 +1900,7 @@ JavaScript environment polyfills set up by React Native at startup (e.g. `Promis
 Metro Babel transformer for React Native applications. Applies [`@react-native/babel-preset`](https://www.npmjs.com/package/@react-native/babel-preset) when transforming source files during bundling.
 ````
 
-### Notice 36
+### Notice 35
 
 - `@react-native/metro-config@0.88.0` — Installed package license text
 
@@ -1833,7 +1936,7 @@ module.exports = mergeConfig(getDefaultConfig(__dirname), config);
 ```
 ````
 
-### Notice 37
+### Notice 36
 
 - `@react-native/normalize-colors@0.74.89` — Installed package license text
 
@@ -1861,9 +1964,10 @@ To run the tests in this package, run the following commands from the React Nati
 2. `yarn jest packages/normalize-color`.
 ````
 
-### Notice 38
+### Notice 37
 
-- `@react-native/normalize-colors@0.88.0` — Installed package license text
+- `@react-native/normalize-colors@0.88.1` — Installed package license text
+- `@react-native/normalize-colors@0.88.2` — Installed package license text
 
 ````text
 # @react-native/normalize-colors
@@ -1876,9 +1980,9 @@ To run the tests in this package, run the following commands from the React Nati
 Color normalization utility for React Native. Converts CSS color values into the numeric form consumed by the native layer.
 ````
 
-### Notice 39
+### Notice 38
 
-- `@react-native/virtualized-lists@0.88.0` — Installed package license text
+- `@react-native/virtualized-lists@0.88.2` — Installed package license text
 
 ````text
 # @react-native/virtualized-lists
@@ -1893,7 +1997,7 @@ Color normalization utility for React Native. Converts CSS color values into the
 Virtualized list primitives (`VirtualizedList`, `VirtualizedSectionList`) backing React Native's `FlatList` and `SectionList` components.
 ````
 
-### Notice 40
+### Notice 39
 
 - `@ronradtke/react-native-markdown-display@8.1.0` — Installed package license text
 
@@ -1921,7 +2025,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 41
+### Notice 40
 
 - `@sinclair/typebox@0.27.12` — Installed package license text
 
@@ -1951,14 +2055,20 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 42
+### Notice 41
 
+- `@types/babel__core@7.20.5` — Installed package license text
+- `@types/babel__generator@7.27.1` — Installed package license text
+- `@types/babel__template@7.4.4` — Installed package license text
+- `@types/babel__traverse@7.28.0` — Installed package license text
+- `@types/connect@3.4.38` — Installed package license text
 - `@types/istanbul-lib-coverage@2.0.6` — Installed package license text
 - `@types/istanbul-lib-report@3.0.3` — Installed package license text
 - `@types/istanbul-reports@3.0.4` — Installed package license text
 - `@types/node@26.6.5` — Installed package license text
 - `@types/react-test-renderer@19.3.0` — Installed package license text
 - `@types/react@19.3.0` — Installed package license text
+- `@types/ws@7.4.7` — Installed package license text
 - `@types/yargs-parser@21.0.3` — Installed package license text
 - `@types/yargs@17.0.35` — Installed package license text
 
@@ -1966,6 +2076,34 @@ THE SOFTWARE.
 MIT License
 
     Copyright (c) Microsoft Corporation.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+````
+
+### Notice 42
+
+- `@types/source-map@0.5.2` — Installed package license text
+
+````text
+MIT License
+
+    Copyright (c) Microsoft Corporation. All rights reserved.
 
     Permission is hereby granted, free of charge, to any person obtaining a copy
     of this software and associated documentation files (the "Software"), to deal
@@ -2117,7 +2255,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Notice 48
 
-- `agent-cli-detector@0.1.7` — Installed package license text
+- `agent-cli-detector@0.1.8` — Installed package license text
 - `sandbox-cli-detector@0.2.0` — Installed package license text
 
 ````text
@@ -4231,34 +4369,6 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### Notice 95
 
-- `deepmerge@4.3.1` — Installed package license text
-
-````text
-The MIT License (MIT)
-
-Copyright (c) 2012 James Halliday, Josh Duff, and other contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-````
-
-### Notice 96
-
 - `defaults@1.0.4` — Installed package license text
 
 ````text
@@ -4286,7 +4396,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 97
+### Notice 96
 
 - `depd@2.0.0` — Installed package license text
 
@@ -4315,7 +4425,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 98
+### Notice 97
 
 - `destroy@1.2.0` — Installed package license text
 
@@ -4344,7 +4454,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 99
+### Notice 98
 
 - `detect-libc@2.1.2` — Installed package license text
 
@@ -4552,7 +4662,7 @@ Apache License
    limitations under the License.
 ````
 
-### Notice 100
+### Notice 99
 
 - `ee-first@1.1.1` — Installed package license text
 
@@ -4580,7 +4690,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 101
+### Notice 100
 
 - `electron-to-chromium@1.5.458` — Installed package license text
 
@@ -4592,7 +4702,7 @@ Permission to use, copy, modify, and/or distribute this software for any purpose
 THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 102
+### Notice 101
 
 - `emoji-regex@8.0.0` — Installed package license text
 - `jsesc@3.1.0` — Installed package license text
@@ -4629,7 +4739,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 103
+### Notice 102
 
 - `encodeurl@1.0.2` — Installed package license text
 - `encodeurl@2.0.0` — Installed package license text
@@ -4659,7 +4769,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 104
+### Notice 103
 
 - `entities@3.0.1` — Installed package license text
 
@@ -4677,7 +4787,7 @@ THIS IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRE
 EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### Notice 105
+### Notice 104
 
 - `error-stack-parser@2.1.4` — Installed package license text
 - `stackframe@1.3.4` — Installed package license text
@@ -4704,7 +4814,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 106
+### Notice 105
 
 - `es-errors@1.3.0` — Installed package license text
 
@@ -4732,7 +4842,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 107
+### Notice 106
 
 - `escalade@3.2.0` — Installed package license text
 
@@ -4748,7 +4858,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 108
+### Notice 107
 
 - `escape-html@1.0.3` — Installed package license text
 
@@ -4779,7 +4889,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 109
+### Notice 108
 
 - `etag@1.8.1` — Installed package license text
 
@@ -4808,9 +4918,9 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 110
+### Notice 109
 
-- `expo-router@58.0.23` — Installed package license text
+- `expo-router@58.1.0` — Installed package license text
 
 ````text
 # expo-router
@@ -4818,7 +4928,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 Check out the [Expo Router documentation](https://docs.expo.dev/routing/introduction/) for more information.
 ````
 
-### Notice 111
+### Notice 110
 
 - `exponential-backoff@3.1.3` — Installed package license text
 
@@ -5026,7 +5136,7 @@ Apache License
    limitations under the License.
 ````
 
-### Notice 112
+### Notice 111
 
 - `fb-dotslash@0.5.8` — Installed package license text
 
@@ -5075,7 +5185,7 @@ exact terms can be found in the [LICENSE-MIT](https://github.com/facebook/dotsla
 [LICENSE-APACHE](https://github.com/facebook/dotslash/blob/main/LICENSE-APACHE) files, respectively.
 ````
 
-### Notice 113
+### Notice 112
 
 - `fbjs-css-vars@1.0.2` — Installed package license text
 - `fbjs@3.0.5` — Installed package license text
@@ -5106,7 +5216,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 114
+### Notice 113
 
 - `fdir@6.5.0` — Installed package license text
 
@@ -5120,9 +5230,10 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 115
+### Notice 114
 
 - `fetch-nodeshim@0.4.10` — Installed package license text
+- `fetch-nodeshim@0.4.12` — Installed package license text
 
 ````text
 MIT License
@@ -5152,7 +5263,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 116
+### Notice 115
 
 - `finalhandler@1.1.2` — Installed package license text
 
@@ -5181,10 +5292,11 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 117
+### Notice 116
 
 - `flow-estree@0.327.0` — Installed package license text
 - `flow-estree@0.331.0` — Installed package license text
+- `flow-estree@0.340.0` — Installed package license text
 
 ````text
 # flow-estree
@@ -5192,7 +5304,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 Flow types for the Flow-ESTree spec produced by the flow parser
 ````
 
-### Notice 118
+### Notice 117
 
 - `flow-parser@0.327.0` — Installed package license text
 
@@ -5229,7 +5341,7 @@ The Flow parser exposes a single `parse(code, [options])` function, where `code`
     - `getRuntime` (optional): `() => Expression` - The expression which should be a reference to the Flow Enums runtime. By default, is `require('flow-enums-runtime')`.
 ````
 
-### Notice 119
+### Notice 118
 
 - `flow-parser@0.331.0` — Installed package license text
 
@@ -5258,6 +5370,83 @@ The Flow parser exposes a single `parse(code, [options])` function, where `code`
 - **reactRuntimeTarget**: `"18"` or `"19"`, defaults to `"18"`. Controls how component `ref` parameters are lowered when `babel` is `true`. React 18 treats `ref` as a separate parameter; React 19 treats it as a regular prop.
 - **sourceFilename**: `string`, defaults to `null`. The filename corresponding to the code that is to be parsed. If non-null, the filename will be added to all source locations in the output AST.
 - **sourceType**: `"module"`, `"script"`, or `"unambiguous"` (default). If `"unambiguous"`, source type will be automatically detected and set to `"module"` if any ES6 imports or exports are present in the code, otherwise source type will be set to `"script"`.
+- **throwOnParseErrors**: `boolean`, defaults to `true`. If `true`, throw a `SyntaxError` for the first parse error. If `false`, return the partial AST with parse errors in the root node's `errors` property.
+- **tokens**: `boolean`, defaults to `false`. If `true`, add all tokens to a `tokens` property on the root node.
+- **transformOptions**: `object`. Options to be supplied to relevant transforms.
+  - `TransformEnumSyntax`
+    - `enable`: `boolean` - Whether to enable the transform. By default, `false`.
+    - `getRuntime` (optional): `() => Expression` - The expression which should be a reference to the Flow Enums runtime. By default, is `require('flow-enums-runtime')`.
+
+## Babel plugin
+
+Flow parser plugin for [Babel](https://babeljs.io/). This plugin switches Babel to use `flow-parser` instead of the `@babel/parser`. The Flow parser uses Rust compiled to WASM for full Flow syntax support.
+
+### Install
+
+Using npm:
+
+```sh
+npm install --save-dev flow-parser
+```
+
+or using yarn:
+
+```sh
+yarn add flow-parser --dev
+```
+
+### Usage
+
+The plugin can be enabled via:
+
+```
+// babel.config.json
+{
+  "plugins": ["flow-parser/babel-plugin"]
+}
+```
+
+If parser options need to be provide you can do so via the `parserOpts` config:
+
+```
+// babel.config.json
+{
+  "plugins": ["flow-parser/babel-plugin"],
+  "parserOpts": {
+    "allowReturnOutsideFunction": true
+  }
+}
+```
+````
+
+### Notice 119
+
+- `flow-parser@0.340.0` — Installed package license text
+
+````text
+# flow-parser
+
+A JavaScript parser built from the Flow's parser compiled to WebAssembly. Can parse ES6, Flow, and JSX syntax.
+
+## What is Flow
+
+See [flow.org](https://flow.org/). The code for the Flow parser [lives on GitHub](https://github.com/meta/flow/tree/master/src/parser).
+
+## What is the Flow Parser
+
+The Flow Parser is a JavaScript parser for Flow syntax. It produces an AST that conforms to the [ESTree spec](https://github.com/estree/estree).
+
+## API
+The Flow parser exposes a single `parse(code, [options])` function, where `code` is the source code to parse as a string, and `options` is an optional object that may contain the following properties:
+- **babel**: `boolean`, defaults to `false`. If `true`, output an AST conforming to Babel's AST format. If `false`, output an AST conforming to the ESTree AST format.
+- **allowReturnOutsideFunction**: `boolean`, defaults to `false`. If `true`, do not error on return statements found outside functions.
+- **flow**: `"all"` or `"detect"`, defaults to `"detect"`. If `"detect"`, only parse syntax as Flow syntax where it is ambiguous whether it is a Flow feature or regular JavaScript when the `@flow` pragma is present in the file. Otherwise if `"all"`, always parse ambiguous syntax as Flow syntax regardless of the presence of an `@flow` pragma. For example `foo<T>(x)` in a file without an `@flow` pragma will be parsed as two comparisons if set to `"detect"`, otherwise if set to `"all"` or the `@flow` pragma is included it will be parsed as a call expression with a type argument.
+- **enableExperimentalComponentSyntax**: `boolean`, defaults to `true`. Controls parsing of Flow component syntax.
+- **enableExperimentalFlowMatchSyntax**: `boolean`, defaults to `true`. Controls parsing of Flow match syntax.
+- **enableExperimentalFlowRecordSyntax**: `boolean`, defaults to `true`. Controls parsing of Flow record syntax.
+- **reactRuntimeTarget**: `"18"` or `"19"`, defaults to `"18"`. Controls how component `ref` parameters are lowered when `babel` is `true`. React 18 treats `ref` as a separate parameter; React 19 treats it as a regular prop.
+- **sourceFilename**: `string`, defaults to `null`. The filename corresponding to the code that is to be parsed. If non-null, the filename will be added to all source locations in the output AST.
+- **sourceType**: `"module"`, `"script"`, or `"unambiguous"` (default). If unspecified or `"unambiguous"`, a `sourceFilename` ending in `.mjs` or `.mts` selects `"module"`. Otherwise, source type is detected from value imports and exports, falling back to `"script"`. An explicit `"module"` or `"script"` takes precedence over the filename.
 - **throwOnParseErrors**: `boolean`, defaults to `true`. If `true`, throw a `SyntaxError` for the first parse error. If `false`, return the partial AST with parse errors in the root node's `errors` property.
 - **tokens**: `boolean`, defaults to `false`. If `true`, add all tokens to a `tokens` property on the root node.
 - **transformOptions**: `object`. Options to be supplied to relevant transforms.
@@ -5392,103 +5581,6 @@ THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH RE
 
 ### Notice 124
 
-- `getenv@2.0.0` — Installed package license text
-
-````text
-The MIT License (MIT)
-Copyright (c) 2012-2019 Christoph Tavan <dev@tavan.de>
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-````
-
-### Notice 125
-
-- `glob@13.0.6` — Installed package license text
-
-````text
-All packages under `src/` are licensed according to the terms in
-their respective `LICENSE` or `LICENSE.md` files.
-
-The remainder of this project is licensed under the Blue Oak
-Model License, as follows:
-
------
-
-# Blue Oak Model License
-
-Version 1.0.0
-
-## Purpose
-
-This license gives everyone as much permission to work with
-this software as possible, while protecting contributors
-from liability.
-
-## Acceptance
-
-In order to receive this license, you must agree to its
-rules.  The rules of this license are both obligations
-under that agreement and conditions to your license.
-You must not do anything with this software that triggers
-a rule that you cannot or will not follow.
-
-## Copyright
-
-Each contributor licenses you to do everything with this
-software that would otherwise infringe that contributor's
-copyright in it.
-
-## Notices
-
-You must ensure that everyone who gets a copy of
-any part of this software from you, with or without
-changes, also gets the text of this license or a link to
-<https://blueoakcouncil.org/license/1.0.0>.
-
-## Excuse
-
-If anyone notifies you in writing that you have not
-complied with [Notices](#notices), you can keep your
-license by taking all practical steps to comply within 30
-days after the notice.  If you do not do so, your license
-ends immediately.
-
-## Patent
-
-Each contributor licenses you to do everything with this
-software that would otherwise infringe any patent claims
-they can license or become able to license.
-
-## Reliability
-
-No contributor can revoke this license.
-
-## No Liability
-
-***As far as the law allows, this software comes as is,
-without any warranty or condition, and no contributor
-will be liable to anyone for any damages related to this
-software or this license, under any kind of legal claim.***
-````
-
-### Notice 126
-
 - `graceful-fs@4.2.11` — Installed package license text
 
 ````text
@@ -5509,7 +5601,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 127
+### Notice 125
 
 - `hasown@2.0.4` — Installed package license text
 
@@ -5537,17 +5629,25 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 128
+### Notice 126
 
-- `hermes-compiler@260318099.0.4` — https://raw.githubusercontent.com/facebook/hermes/d412d3bd851278712c20cca25d094e32641a0465/LICENSE (commit from published npm version gitHead)
-- `metro-babel-transformer@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
-- `metro-cache-key@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
-- `metro-cache@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
-- `metro-minify-terser@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
-- `metro-runtime@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
-- `metro-symbolicate@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
-- `metro-transform-plugins@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
-- `metro-transform-worker@0.87.1` — https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE
+- `hermes-compiler@260318099.0.5` — https://raw.githubusercontent.com/facebook/hermes/9a115f15785851f4ff2747ebb090ddd066fc8ad2/LICENSE (commit from published npm version gitHead)
+- `metro-babel-transformer@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-babel-transformer@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
+- `metro-cache-key@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-cache-key@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
+- `metro-cache@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-cache@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
+- `metro-minify-terser@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-minify-terser@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
+- `metro-runtime@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-runtime@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
+- `metro-symbolicate@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-symbolicate@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
+- `metro-transform-plugins@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-transform-plugins@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
+- `metro-transform-worker@0.87.1` — https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE
+- `metro-transform-worker@0.88.2` — https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE
 
 ````text
 MIT License
@@ -5573,7 +5673,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 129
+### Notice 127
 
 - `hosted-git-info@7.0.2` — Installed package license text
 
@@ -5593,7 +5693,7 @@ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 130
+### Notice 128
 
 - `html-parse-stringify@4.0.1` — Installed package license text
 
@@ -5622,7 +5722,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 131
+### Notice 129
 
 - `http-errors@2.0.1` — Installed package license text
 
@@ -5651,7 +5751,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 132
+### Notice 130
 
 - `hyphenate-style-name@1.1.0` — Installed package license text
 
@@ -5687,7 +5787,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### Notice 133
+### Notice 131
 
 - `i18next@26.4.7` — Installed package license text
 
@@ -5715,7 +5815,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 134
+### Notice 132
 
 - `ignore@5.3.2` — Installed package license text
 
@@ -5743,7 +5843,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 135
+### Notice 133
 
 - `inherits@2.0.4` — Installed package license text
 
@@ -5765,7 +5865,7 @@ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 136
+### Notice 134
 
 - `inline-style-prefixer@7.0.1` — Installed package license text
 
@@ -5793,7 +5893,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 137
+### Notice 135
 
 - `is-arrayish@0.3.4` — Installed package license text
 
@@ -5821,7 +5921,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 138
+### Notice 136
 
 - `is-core-module@2.17.0` — Installed package license text
 
@@ -5848,7 +5948,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 139
+### Notice 137
 
 - `isexe@2.0.0` — Installed package license text
 - `lru-cache@5.1.1` — Installed package license text
@@ -5875,7 +5975,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 140
+### Notice 138
 
 - `jimp-compact@0.16.1` — Installed package license text
 
@@ -5911,7 +6011,7 @@ See [jimp docs](https://github.com/oliver-moran/jimp/tree/master/packages/jimp) 
 MIT - Based on [Jimp](https://github.com/oliver-moran/jimp/blob/master/LICENSE)
 ````
 
-### Notice 141
+### Notice 139
 
 - `js-tokens@4.0.0` — Installed package license text
 
@@ -5939,7 +6039,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 142
+### Notice 140
 
 - `js-yaml@4.3.2` — Installed package license text
 
@@ -5967,7 +6067,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 143
+### Notice 141
 
 - `jsc-safe-url@0.2.4` — Installed package license text
 
@@ -5987,7 +6087,7 @@ AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT
 OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 144
+### Notice 142
 
 - `json5@2.2.3` — Installed package license text
 
@@ -6017,7 +6117,7 @@ SOFTWARE.
 [others]: https://github.com/json5/json5/contributors
 ````
 
-### Notice 145
+### Notice 143
 
 - `kleur@3.0.3` — Installed package license text
 
@@ -6045,7 +6145,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 146
+### Notice 144
 
 - `lan-network@0.2.1` — Installed package license text
 
@@ -6073,9 +6173,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 147
+### Notice 145
 
-- `lightningcss-darwin-arm64@1.33.0` — Installed package license text
+- `lightningcss-linux-x64-gnu@1.33.0` — Installed package license text
+- `lightningcss-linux-x64-musl@1.33.0` — Installed package license text
 - `lightningcss@1.33.0` — Installed package license text
 
 ````text
@@ -6454,7 +6555,7 @@ This Source Code Form is "Incompatible With Secondary Licenses", as
 defined by the Mozilla Public License, v. 2.0.
 ````
 
-### Notice 148
+### Notice 146
 
 - `linkify-it@4.0.1` — Installed package license text
 
@@ -6483,7 +6584,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 149
+### Notice 147
 
 - `lodash.debounce@4.0.8` — Installed package license text
 - `lodash.throttle@4.1.1` — Installed package license text
@@ -6538,7 +6639,7 @@ licenses; we recommend you read them, as their terms may differ from the
 terms above.
 ````
 
-### Notice 150
+### Notice 148
 
 - `loose-envify@1.4.0` — Installed package license text
 
@@ -6566,7 +6667,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 151
+### Notice 149
 
 - `lru-cache@10.4.3` — Installed package license text
 
@@ -6588,108 +6689,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 152
-
-- `lru-cache@11.5.3` — Installed package license text
-- `minipass@7.1.3` — Installed package license text
-- `path-scurry@2.0.2` — Installed package license text
-- `sax@1.6.1` — Installed package license text
-
-````text
-# Blue Oak Model License
-
-Version 1.0.0
-
-## Purpose
-
-This license gives everyone as much permission to work with
-this software as possible, while protecting contributors
-from liability.
-
-## Acceptance
-
-In order to receive this license, you must agree to its
-rules.  The rules of this license are both obligations
-under that agreement and conditions to your license.
-You must not do anything with this software that triggers
-a rule that you cannot or will not follow.
-
-## Copyright
-
-Each contributor licenses you to do everything with this
-software that would otherwise infringe that contributor's
-copyright in it.
-
-## Notices
-
-You must ensure that everyone who gets a copy of
-any part of this software from you, with or without
-changes, also gets the text of this license or a link to
-<https://blueoakcouncil.org/license/1.0.0>.
-
-## Excuse
-
-If anyone notifies you in writing that you have not
-complied with [Notices](#notices), you can keep your
-license by taking all practical steps to comply within 30
-days after the notice.  If you do not do so, your license
-ends immediately.
-
-## Patent
-
-Each contributor licenses you to do everything with this
-software that would otherwise infringe any patent claims
-they can license or become able to license.
-
-## Reliability
-
-No contributor can revoke this license.
-
-## No Liability
-
-***As far as the law allows, this software comes as is,
-without any warranty or condition, and no contributor
-will be liable to anyone for any damages related to this
-software or this license, under any kind of legal claim.***
-````
-
-### Notice 153
-
-- `makeerror@1.0.12` — Installed package license text
-- `tmpl@1.0.5` — Installed package license text
-
-````text
-BSD License
-
-Copyright (c) 2014, Naitik Shah. All rights reserved.
-
-Redistribution and use in source and binary forms, with or without modification,
-are permitted provided that the following conditions are met:
-
- * Redistributions of source code must retain the above copyright notice, this
-   list of conditions and the following disclaimer.
-
- * Redistributions in binary form must reproduce the above copyright notice,
-   this list of conditions and the following disclaimer in the documentation
-   and/or other materials provided with the distribution.
-
- * Neither the name Naitik Shah nor the names of its contributors may be used to
-   endorse or promote products derived from this software without specific
-   prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
-ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
-WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
-DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
-ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
-(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
-LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
-ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-````
-
-### Notice 154
+### Notice 150
 
 - `markdown-it@13.0.2` — Installed package license text
 
@@ -6718,7 +6718,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 155
+### Notice 151
 
 - `mdurl@1.0.1` — Installed package license text
 
@@ -6770,7 +6770,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
 IN THE SOFTWARE.
 ````
 
-### Notice 156
+### Notice 152
 
 - `memoize-one@5.2.1` — Installed package license text
 - `memoize-one@6.0.0` — Installed package license text
@@ -6799,7 +6799,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 157
+### Notice 153
 
 - `merge-stream@2.0.0` — Installed package license text
 
@@ -6827,9 +6827,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 158
+### Notice 154
 
 - `metro-config@0.87.1` — Installed package license text
+- `metro-config@0.88.2` — Installed package license text
 
 ````text
 # Metro Config
@@ -6837,9 +6838,10 @@ THE SOFTWARE.
 🚇 Config resolver and transformer for [Metro](https://metrobundler.dev/).
 ````
 
-### Notice 159
+### Notice 155
 
 - `metro-core@0.87.1` — Installed package license text
+- `metro-core@0.88.2` — Installed package license text
 
 ````text
 # Metro
@@ -6849,9 +6851,10 @@ THE SOFTWARE.
 (TODO)
 ````
 
-### Notice 160
+### Notice 156
 
 - `metro-file-map@0.87.1` — Installed package license text
+- `metro-file-map@0.88.2` — Installed package license text
 
 ````text
 # \[Experimental\] Metro File Map
@@ -6868,9 +6871,10 @@ If you need to rely on `metro-file-map` APIs directly please
 use case.
 ````
 
-### Notice 161
+### Notice 157
 
 - `metro-resolver@0.87.1` — Installed package license text
+- `metro-resolver@0.88.2` — Installed package license text
 
 ````text
 # metro-resolver
@@ -6878,9 +6882,10 @@ use case.
 🚇 [Metro](https://metrobundler.dev/) resolution logic
 ````
 
-### Notice 162
+### Notice 158
 
 - `metro-source-map@0.87.1` — Installed package license text
+- `metro-source-map@0.88.2` — Installed package license text
 
 ````text
 # Metro
@@ -6890,9 +6895,10 @@ use case.
 (TODO)
 ````
 
-### Notice 163
+### Notice 159
 
 - `metro@0.87.1` — Installed package license text
+- `metro@0.88.2` — Installed package license text
 
 ````text
 # Metro
@@ -6906,7 +6912,7 @@ use case.
 This project was previously part of the [react-native](https://github.com/facebook/react-native) repository. In this smaller repository it is easier for the team working on Metro to respond to both issues and pull requests. See [react-native#13976](https://github.com/facebook/react-native/issues/13976) for the initial announcement.
 ````
 
-### Notice 164
+### Notice 160
 
 - `mime-db@1.52.0` — Installed package license text
 - `mime-db@1.54.0` — Installed package license text
@@ -6937,7 +6943,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 165
+### Notice 161
 
 - `mime@1.6.0` — Installed package license text
 
@@ -6965,7 +6971,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 166
+### Notice 162
 
 - `minimatch@10.2.6` — Installed package license text
 
@@ -7027,7 +7033,7 @@ will be liable to anyone for any damages related to this
 software or this license, under any kind of legal claim._**
 ````
 
-### Notice 167
+### Notice 163
 
 - `ms@2.0.0` — Installed package license text
 
@@ -7055,7 +7061,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 168
+### Notice 164
 
 - `ms@2.1.3` — Installed package license text
 
@@ -7083,7 +7089,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 169
+### Notice 165
 
 - `nanoid@3.3.20` — Installed package license text
 
@@ -7110,7 +7116,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 170
+### Notice 166
 
 - `negotiator@0.6.3` — Installed package license text
 - `negotiator@0.6.4` — Installed package license text
@@ -7143,7 +7149,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 171
+### Notice 167
 
 - `node-fetch@2.7.0` — Installed package license text
 
@@ -7171,7 +7177,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 172
+### Notice 168
 
 - `node-forge@1.4.0` — Installed package license text
 
@@ -7508,7 +7514,7 @@ PROGRAMS), EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGES.
 ````
 
-### Notice 173
+### Notice 169
 
 - `node-int64@0.4.0` — Installed package license text
 
@@ -7534,7 +7540,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 174
+### Notice 170
 
 - `node-releases@2.0.59` — Installed package license text
 
@@ -7562,187 +7568,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 175
-
-- `noxcturnal@0.1.4` — Installed package license text
-
-````text
-# Noxcturnal
-
-Noxcturnal is a native-backed JavaScript transformation library. It combines a typed,
-Babel-like visitor API in TypeScript with parsing, semantic analysis, traversal, edit validation,
-rendering, and source-map generation in Rust.
-
-Noxcturnal is an independent transform runtime. It is not a Metro transformer and does not collect
-dependencies, rewrite modules, or wrap output for a particular framework.
-
-> [!NOTE]
-> Noxcturnal is under active development. Its public API may change before the first stable release.
-
-## Installation
-
-```sh
-pnpm add noxcturnal
-```
-
-Noxcturnal requires Node.js 18 or later. The package selects a prebuilt native binary for supported
-macOS, Linux, and Windows targets.
-
-## Usage
-
-Plugins declare exactly which nodes and fields they need. Noxcturnal compiles those declarations
-into native routes, sends only the requested data to JavaScript, and commits the resulting edits as
-one transaction.
-
-```ts
-import { defineNativePipeline, defineNativePlugin, defineVisitor, transform } from 'noxcturnal';
-
-const replaceBuildId = defineNativePlugin({
-  name: 'replace-build-id',
-  contract: { metadata: { writes: ['replacedBuildId'] } },
-  visitors: [
-    defineVisitor(
-      'Identifier',
-      {
-        fields: ['name', 'global'],
-        where: { name: { equals: '__BUILD_ID__' } },
-      },
-      path => {
-        if (path.node.global) {
-          path.replaceWith(path.context.code.stringLiteral('development'));
-          path.context.metadata.set('replacedBuildId', true);
-        }
-      },
-    ),
-  ],
-});
-
-const pipeline = defineNativePipeline({
-  phases: [{ name: 'application', plugins: [replaceBuildId] }],
-});
-
-const result = transform('console.log(__BUILD_ID__);', 'app.js', pipeline);
-
-if (result.status === 'complete') {
-  console.log(result.code);
-}
-```
-
-Every plugin in a phase observes the same immutable input. Its edits become visible together at the
-phase boundary, after validation and an optional reparse. Split dependent transforms into separate
-phases when a later transform must observe an earlier transform's output.
-
-Plugins that only apply to particular syntax can declare a necessary condition:
-
-```ts
-contract: {
-  syntax: {
-    anyOf: ['AsyncFunction', 'Super'];
-  }
-}
-```
-
-The plugin runs only when at least one listed feature occurs in the current phase's input.
-Features are concrete AST node kinds, plus `AsyncFunction` (including async arrows and methods)
-and `GeneratorFunction` (including generator methods). Comments, strings, and property names do
-not count as the syntax they mention. Choose a conservative condition: use `analyze` for further
-semantic checks. A rejected plugin skips all lifecycle hooks, including state creation and cleanup,
-and adds no retention or child hydration requirements. Native syntax selection shares the input
-parse with active visitors and is reevaluated when earlier phases change the source. Pipelines
-without syntax requirements keep their existing execution path.
-
-`path.matchesPattern()` uses native AST facts. Declare `fields: ['memberPath']` for static or
-computed member expressions or `fields: ['name']` for identifiers, including in child contracts.
-Missing declarations throw. An identifier reached through a `memberPath` declaration returns false,
-as do other nodes such as a `super()` callee or a spread argument. Matching never reparses source
-in JavaScript. For fixed patterns, prefer a native
-`where: { memberPath: { equals: 'process.env.NODE_ENV' } }` predicate. Predicates share chain
-prefixes without transferring full paths for every nested member.
-
-Generated UIDs avoid decoded AST identifier names and names already reserved in the phase. Text
-inside comments and string literals does not reserve names.
-
-### Configuration and per-file data
-
-Pipeline definitions describe reusable program configuration:
-
-- `plugin.withOptions(options)` creates a definition with different declared behavior.
-- `plugin.withParameters(values)` binds values used by native predicates.
-- `pluginData` passes current-file data to state factories, hooks, and visitors.
-
-```ts
-const result = transform(source, filename, pipeline, {
-  pluginData: { platform: 'ios' },
-});
-```
-
-Do not close over per-file data in a reusable plugin definition. Read it from `pluginData` instead.
-If that data affects output, include it in the consumer's transform-result cache key;
-`pipelineCacheKey` intentionally covers only Noxcturnal-owned configuration.
-
-### Native transforms
-
-A phase can run declarative native transforms without a JavaScript visitor:
-
-```ts
-const pipeline = defineNativePipeline({
-  phases: [
-    {
-      name: 'syntax',
-      native: {
-        typescript: 'strip',
-        transforms: {
-          optionalChaining: { loose: false },
-          nullishCoalescingOperator: { loose: false },
-        },
-      },
-    },
-  ],
-});
-```
-
-The native surface includes TypeScript and Flow erasure, JSX modes, React Compiler and React
-Refresh integration, common ES syntax lowering, constant folding, and dead-code elimination.
-
-### Transform outcomes
-
-`transform` has three outcomes:
-
-- A successful transform returns a `NativeTransformResult`.
-- An intentional compatibility boundary returns a `NativeBailoutResult` with the pristine input in
-  `source`.
-- Invalid input or configuration and internal failures throw.
-
-Run a compatibility transformer only for a returned bailout. Thrown failures should propagate.
-Syntax failures use `TransformSyntaxError`; fatal native failures use `NativeTransformError` with
-the stable code `NOXCTURNAL_TRANSFORM_ERROR`.
-
-## Development
-
-The reproducible development environment includes Node.js, pnpm, Rust, CMake, Ninja, Python, and
-the C++ tools needed to build the optional Hermes-backed Flow parser.
-
-```sh
-nix develop
-pnpm install
-pnpm build
-pnpm check
-pnpm benchmark
-```
-
-Use `pnpm format` to format the TypeScript and Rust sources. User-visible changes should include a
-changeset because the main package and its native platform packages are released as one fixed
-version group.
-
-The test suite is organized by ownership and purpose; see [test/README.md](test/README.md) before
-adding, moving, or deleting coverage.
-
-## License
-
-MIT
-````
-
-### Notice 176
+### Notice 171
 
 - `npm-package-arg@11.0.3` — Installed package license text
 
@@ -7764,7 +7590,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 177
+### Notice 172
 
 - `nullthrows@1.1.1` — Installed package license text
 
@@ -7779,9 +7605,10 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 178
+### Notice 173
 
 - `ob1@0.87.1` — Installed package license text
+- `ob1@0.88.2` — Installed package license text
 
 ````text
 # ob1
@@ -7789,7 +7616,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 A small library for working with 0- and 1-based offsets in a type-checked way.
 ````
 
-### Notice 179
+### Notice 174
 
 - `on-finished@2.3.0` — Installed package license text
 - `on-finished@2.4.1` — Installed package license text
@@ -7820,7 +7647,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 180
+### Notice 175
 
 - `on-headers@1.1.0` — Installed package license text
 
@@ -7849,7 +7676,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 181
+### Notice 176
 
 - `parse-png@2.1.0` — Installed package license text
 - `shebang-command@2.0.0` — Installed package license text
@@ -7866,7 +7693,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 182
+### Notice 177
 
 - `parseurl@1.3.3` — Installed package license text
 
@@ -7896,7 +7723,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 183
+### Notice 178
 
 - `path-parse@1.0.7` — Installed package license text
 
@@ -7924,7 +7751,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 184
+### Notice 179
 
 - `picocolors@1.1.1` — Installed package license text
 
@@ -7946,7 +7773,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 185
+### Notice 180
 
 - `picomatch@2.3.2` — Installed package license text
 - `picomatch@4.0.7` — Installed package license text
@@ -7975,7 +7802,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 186
+### Notice 181
 
 - `plist@3.1.1` — Installed package license text
 
@@ -8006,7 +7833,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 187
+### Notice 182
 
 - `pngjs@3.4.0` — Installed package license text
 
@@ -8033,7 +7860,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 188
+### Notice 183
 
 - `postcss-value-parser@4.2.0` — Installed package license text
 
@@ -8062,7 +7889,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 189
+### Notice 184
 
 - `postcss@8.5.30` — Installed package license text
 
@@ -8089,7 +7916,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 190
+### Notice 185
 
 - `proc-log@4.2.0` — Installed package license text
 
@@ -8111,7 +7938,7 @@ ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR
 IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 191
+### Notice 186
 
 - `progress@2.0.3` — Installed package license text
 
@@ -8140,7 +7967,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 192
+### Notice 187
 
 - `promise@7.3.1` — Installed package license text
 - `promise@8.3.0` — Installed package license text
@@ -8167,7 +7994,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 193
+### Notice 188
 
 - `prompts@2.4.2` — Installed package license text
 - `sisteransi@1.0.5` — Installed package license text
@@ -8196,7 +8023,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 194
+### Notice 189
 
 - `range-parser@1.2.1` — Installed package license text
 
@@ -8226,7 +8053,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 195
+### Notice 190
 
 - `react-devtools-core@6.1.5` — Installed package license text
 
@@ -8385,7 +8212,7 @@ yarn start:standalone
 Run the standalone UI using `yarn start` in the [`react-devtools`](https://github.com/facebook/react/tree/main/packages/react-devtools).
 ````
 
-### Notice 196
+### Notice 191
 
 - `react-fast-compare@3.2.2` — Installed package license text
 
@@ -8414,7 +8241,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 197
+### Notice 192
 
 - `react-freeze@1.0.4` — Installed package license text
 
@@ -8442,7 +8269,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 198
+### Notice 193
 
 - `react-i18next@17.0.20` — Installed package license text
 
@@ -8470,7 +8297,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 199
+### Notice 194
 
 - `react-native-drawer-layout@4.2.12` — Installed package license text
 
@@ -8498,7 +8325,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 200
+### Notice 195
 
 - `react-native-fit-image@1.5.5` — Installed package license text
 
@@ -8513,7 +8340,7 @@ SOFTWARE.
  */
 ````
 
-### Notice 201
+### Notice 196
 
 - `react-native-gesture-handler@3.4.0` — Installed package license text
 - `react-native-reanimated@4.7.1` — Installed package license text
@@ -8542,7 +8369,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 202
+### Notice 197
 
 - `react-native-is-edge-to-edge@1.3.1` — Installed package license text
 
@@ -8570,9 +8397,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 203
+### Notice 198
 
-- `react-native-safe-area-context@5.10.1` — Installed package license text
+- `react-native-safe-area-context@5.11.1` — Installed package license text
 
 ````text
 MIT License
@@ -8598,9 +8425,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 204
+### Notice 199
 
-- `react-native-screens@4.30.0` — Installed package license text
+- `react-native-screens@4.31.0` — Installed package license text
 
 ````text
 The MIT License (MIT)
@@ -8626,7 +8453,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 205
+### Notice 200
 
 - `react-native-web@0.21.4` — Installed package license text
 
@@ -8655,7 +8482,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 206
+### Notice 201
 
 - `react-native-worklets@0.13.0` — Installed package license text
 
@@ -8682,7 +8509,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 207
+### Notice 202
 
 - `regenerator-runtime@0.13.11` — Installed package license text
 
@@ -8710,7 +8537,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 208
+### Notice 203
 
 - `regjsgen@0.8.0` — Installed package license text
 
@@ -8739,7 +8566,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 209
+### Notice 204
 
 - `regjsparser@0.13.4` — Installed package license text
 
@@ -8767,7 +8594,7 @@ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### Notice 210
+### Notice 205
 
 - `require-directory@2.1.1` — Installed package license text
 
@@ -8796,7 +8623,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 211
+### Notice 206
 
 - `resolve-workspace-root@2.0.1` — Installed package license text
 
@@ -8824,7 +8651,7 @@ Copyright (c) 2024-present Cedric van Putten <me@cedric.dev>
 > THE SOFTWARE.
 ````
 
-### Notice 212
+### Notice 207
 
 - `resolve@1.22.13` — Installed package license text
 
@@ -8852,7 +8679,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 213
+### Notice 208
 
 - `safe-buffer@5.2.1` — Installed package license text
 
@@ -8880,7 +8707,69 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 214
+### Notice 209
+
+- `sax@1.6.1` — Installed package license text
+
+````text
+# Blue Oak Model License
+
+Version 1.0.0
+
+## Purpose
+
+This license gives everyone as much permission to work with
+this software as possible, while protecting contributors
+from liability.
+
+## Acceptance
+
+In order to receive this license, you must agree to its
+rules.  The rules of this license are both obligations
+under that agreement and conditions to your license.
+You must not do anything with this software that triggers
+a rule that you cannot or will not follow.
+
+## Copyright
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe that contributor's
+copyright in it.
+
+## Notices
+
+You must ensure that everyone who gets a copy of
+any part of this software from you, with or without
+changes, also gets the text of this license or a link to
+<https://blueoakcouncil.org/license/1.0.0>.
+
+## Excuse
+
+If anyone notifies you in writing that you have not
+complied with [Notices](#notices), you can keep your
+license by taking all practical steps to comply within 30
+days after the notice.  If you do not do so, your license
+ends immediately.
+
+## Patent
+
+Each contributor licenses you to do everything with this
+software that would otherwise infringe any patent claims
+they can license or become able to license.
+
+## Reliability
+
+No contributor can revoke this license.
+
+## No Liability
+
+***As far as the law allows, this software comes as is,
+without any warranty or condition, and no contributor
+will be liable to anyone for any damages related to this
+software or this license, under any kind of legal claim.***
+````
+
+### Notice 210
 
 - `send@0.19.2` — Installed package license text
 
@@ -8910,7 +8799,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 215
+### Notice 211
 
 - `serve-static@1.16.3` — Installed package license text
 
@@ -8942,7 +8831,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 216
+### Notice 212
 
 - `setimmediate@1.0.5` — Installed package license text
 
@@ -8969,7 +8858,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 217
+### Notice 213
 
 - `setprototypeof@1.2.0` — Installed package license text
 
@@ -8989,7 +8878,7 @@ OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
 CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 218
+### Notice 214
 
 - `sf-symbols-typescript@2.2.0` — Installed package license text
 
@@ -9017,7 +8906,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 219
+### Notice 215
 
 - `shell-quote@1.12.0` — Installed package license text
 
@@ -9048,7 +8937,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 220
+### Notice 216
 
 - `signal-exit@3.0.7` — Installed package license text
 
@@ -9071,7 +8960,7 @@ WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
 ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 221
+### Notice 217
 
 - `simple-plist@1.3.1` — Installed package license text
 
@@ -9098,7 +8987,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 222
+### Notice 218
 
 - `simple-swizzle@0.2.4` — Installed package license text
 
@@ -9126,7 +9015,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 223
+### Notice 219
 
 - `slugify@1.6.9` — Installed package license text
 
@@ -9154,7 +9043,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 224
+### Notice 220
 
 - `source-map-js@1.2.2` — Installed package license text
 - `source-map@0.5.7` — Installed package license text
@@ -9190,7 +9079,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### Notice 225
+### Notice 221
 
 - `source-map-support@0.5.21` — Installed package license text
 
@@ -9218,7 +9107,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 226
+### Notice 222
 
 - `stacktrace-parser@0.1.11` — Installed package license text
 
@@ -9246,7 +9135,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 227
+### Notice 223
 
 - `standard-navigation@0.0.5` — Installed package license text
 
@@ -9381,7 +9270,7 @@ An event emitter that can be used to emit events. Calling `emit` accepts an obje
 The returned event object contains a `defaultPrevented` boolean (when `canPreventDefault` is `true`) which can be used to check whether `event.preventDefault()` was called by a listener.
 ````
 
-### Notice 228
+### Notice 224
 
 - `statuses@1.5.0` — Installed package license text
 - `statuses@2.0.2` — Installed package license text
@@ -9411,7 +9300,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 229
+### Notice 225
 
 - `stream-buffers@2.2.0` — Installed package license text
 
@@ -9575,7 +9464,7 @@ node-stream-buffer is free and unencumbered public domain software. For more inf
 [node-buffer-docs]: http://nodejs.org/api/buffer.html
 ````
 
-### Notice 230
+### Notice 226
 
 - `structured-headers@0.4.1` — Installed package license text
 
@@ -9815,7 +9704,7 @@ of the api.
 [2]: https://github.com/httpwg/structured-field-tests
 ````
 
-### Notice 231
+### Notice 227
 
 - `styleq@0.1.3` — Installed package license text
 
@@ -9843,7 +9732,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 232
+### Notice 228
 
 - `supports-hyperlinks@2.3.0` — Installed package license text
 
@@ -9859,7 +9748,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 233
+### Notice 229
 
 - `supports-preserve-symlinks-flag@1.0.0` — Installed package license text
 
@@ -9887,7 +9776,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 234
+### Notice 230
 
 - `terser@5.51.2` — Installed package license text
 
@@ -9921,7 +9810,7 @@ THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
 SUCH DAMAGE.
 ````
 
-### Notice 235
+### Notice 231
 
 - `throat@5.0.0` — Installed package license text
 
@@ -9947,7 +9836,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 236
+### Notice 232
 
 - `tinyglobby@0.2.17` — Installed package license text
 
@@ -9975,7 +9864,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 237
+### Notice 233
 
 - `to-regex-range@5.0.1` — Installed package license text
 
@@ -10003,7 +9892,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 238
+### Notice 234
 
 - `toidentifier@1.0.1` — Installed package license text
 
@@ -10031,7 +9920,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 239
+### Notice 235
 
 - `type-fest@0.21.3` — Installed package license text
 
@@ -10047,7 +9936,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 240
+### Notice 236
 
 - `typescript@6.0.3` — Installed package license text
 
@@ -10306,7 +10195,7 @@ MATERIALS OR THE USE OR OTHER DEALINGS IN THE MATERIALS.
 ------------- End of ThirdPartyNotices ------------------------------------------- */
 ````
 
-### Notice 241
+### Notice 237
 
 - `ua-parser-js@1.0.41` — Installed package license text
 
@@ -10334,7 +10223,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 242
+### Notice 238
 
 - `undici-types@8.9.0` — Installed package license text
 
@@ -10362,7 +10251,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 243
+### Notice 239
 
 - `unpipe@1.0.0` — Installed package license text
 
@@ -10391,7 +10280,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 244
+### Notice 240
 
 - `update-browserslist-db@1.3.4` — Installed package license text
 
@@ -10418,7 +10307,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 245
+### Notice 241
 
 - `use-latest-callback@0.2.6` — Installed package license text
 
@@ -10446,7 +10335,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 246
+### Notice 242
 
 - `utils-merge@1.0.1` — Installed package license text
 
@@ -10473,35 +10362,7 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 247
-
-- `uuid@7.0.3` — Installed package license text
-
-````text
-The MIT License (MIT)
-
-Copyright (c) 2010-2016 Robert Kieffer and other contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-````
-
-### Notice 248
+### Notice 243
 
 - `validate-npm-package-name@5.0.1` — Installed package license text
 
@@ -10514,7 +10375,7 @@ Permission to use, copy, modify, and/or distribute this software for any purpose
 THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 249
+### Notice 244
 
 - `vary@1.1.2` — Installed package license text
 
@@ -10543,7 +10404,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 250
+### Notice 245
 
 - `vlq@1.0.1` — Installed package license text
 
@@ -10557,27 +10418,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 251
-
-- `walker@1.0.8` — Installed package license text
-
-````text
-Copyright 2013 Naitik Shah
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-  http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-````
-
-### Notice 252
+### Notice 246
 
 - `warn-once@0.1.1` — Installed package license text
 
@@ -10605,7 +10446,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 253
+### Notice 247
 
 - `wcwidth@1.0.1` — Installed package license text
 
@@ -10641,7 +10482,7 @@ ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### Notice 254
+### Notice 248
 
 - `webidl-conversions@3.0.1` — Installed package license text
 
@@ -10660,7 +10501,7 @@ Redistribution and use in source and binary forms, with or without modification,
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ````
 
-### Notice 255
+### Notice 249
 
 - `whatwg-fetch@3.6.20` — Installed package license text
 
@@ -10687,7 +10528,7 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 256
+### Notice 250
 
 - `whatwg-url-minimum@0.2.0` — Installed package license text
 
@@ -10717,7 +10558,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 257
+### Notice 251
 
 - `whatwg-url@5.0.0` — Installed package license text
 
@@ -10745,7 +10586,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 258
+### Notice 252
 
 - `ws@7.5.13` — Installed package license text
 
@@ -10773,7 +10614,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ````
 
-### Notice 259
+### Notice 253
 
 - `ws@8.22.0` — Installed package license text
 
@@ -10800,9 +10641,9 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ````
 
-### Notice 260
+### Notice 254
 
-- `xcode@3.0.1` — Installed package license text
+- `xcode@4.0.0` — Installed package license text
 
 ````text
 Apache License
@@ -11018,7 +10859,7 @@ This product includes software developed at
 The Apache Software Foundation (http://www.apache.org/).
 ````
 
-### Notice 261
+### Notice 255
 
 - `xml2js@0.6.0` — Installed package license text
 
@@ -11044,7 +10885,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
 IN THE SOFTWARE.
 ````
 
-### Notice 262
+### Notice 256
 
 - `xmlbuilder@11.0.1` — Installed package license text
 - `xmlbuilder@15.1.1` — Installed package license text
@@ -11073,7 +10914,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 263
+### Notice 257
 
 - `y18n@5.0.8` — Installed package license text
 
@@ -11093,7 +10934,7 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ````
 
-### Notice 264
+### Notice 258
 
 - `yargs-parser@21.1.1` — Installed package license text
 
@@ -11114,7 +10955,7 @@ WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
 ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### Notice 265
+### Notice 259
 
 - `yargs@17.7.3` — Installed package license text
 
@@ -11142,37 +10983,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 ````
 
-### Notice 266
-
-- `zod@3.25.76` — Installed package license text
-
-````text
-MIT License
-
-Copyright (c) 2025 Colin McDonnell
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-````
-
 ## Native prebuilt dependency supplement
 
-React Native 0.88.0 embeds these constituents in `ReactNativeDependencies.framework`. Versions and source tags come from [its prebuild configuration](https://raw.githubusercontent.com/facebook/react-native/v0.88.0/scripts/releases/ios-prebuild/configuration.js). Generated CocoaPods facade acknowledgements do not include their original upstream notices. These complete, checksum-pinned files supplement the installed npm notices above.
+React Native 0.88.2 embeds these constituents in `ReactNativeDependencies.framework`. Versions and source tags come from [its prebuild configuration](https://raw.githubusercontent.com/facebook/react-native/v0.88.2/scripts/releases/ios-prebuild/configuration.js). Generated CocoaPods facade acknowledgements do not include their original upstream notices. These complete, checksum-pinned files supplement the installed npm notices above.
 
 ### Boost 1.84.0
 

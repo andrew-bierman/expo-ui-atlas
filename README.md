@@ -11,7 +11,7 @@ bun install
 bun start
 ```
 
-Scan the terminal QR code with **Expo Go for SDK 58**. The project uses Expo SDK 58.0.14 and `@expo/ui` 58.0.20. All native dependencies are included in compatible Expo Go; there are no custom native modules and no development build is required.
+Scan the terminal QR code with **Expo Go for SDK 58**. The project uses Expo SDK 58.1.3 and `@expo/ui` 58.1.2. All native dependencies are included in compatible Expo Go; there are no custom native modules and no development build is required.
 
 **Expo Go distribution matters:** the iOS App Store version may lag SDK 58. Get a matching build through [expo.dev/go](https://expo.dev/go) and follow Expo's [version mismatch guide](https://docs.expo.dev/troubleshooting/expo-go-version-mismatch/). Physical iOS installation of newer Expo Go may require Apple's signing/distribution steps. An older Expo Go cannot load this SDK; do not downgrade only `expo` without reviewing Expo UI's APIs.
 

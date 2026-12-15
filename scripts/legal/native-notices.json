@@ -1,7 +1,7 @@
 {
-  "reactNativeVersion": "0.88.0",
-  "provenanceUrl": "https://raw.githubusercontent.com/facebook/react-native/v0.88.0/scripts/releases/ios-prebuild/configuration.js",
-  "provenanceSha256": "fb85decebd8bc20ff86efcb617497bd62bdb5e653d9dcf18ad284bc9aafe0033",
+  "reactNativeVersion": "0.88.2",
+  "provenanceUrl": "https://raw.githubusercontent.com/facebook/react-native/v0.88.2/scripts/releases/ios-prebuild/configuration.js",
+  "provenanceSha256": "b52a9850a992df25283f05c4449aae8c07361450d325eae694fac22f843148a9",
   "noticeReview": "Tagged upstream repository roots inspected 2026-10-17 (America/Denver): no additional NOTICE file. Folly LICENSE includes its FarmHash terms; glog COPYING is retained in full. DoubleConversion COPYING repeats LICENSE terms. fast_float offers MIT as an alternative. SocketRocket LICENSE-examples covers examples not selected by the native prebuild configuration.",
   "notices": [
     {
