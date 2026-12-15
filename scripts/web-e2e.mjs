@@ -28,7 +28,7 @@ try {
     .waitFor();
   await search.fill('');
   await page
-    .getByText(/65 collections/)
+    .getByText(/^13 collections$/)
     .first()
     .waitFor();
   console.log('Web catalog search and recovery passed');
