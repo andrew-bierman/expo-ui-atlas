@@ -488,7 +488,7 @@ export function Dates() {
         <C.DatePickerDialog
           onDismissRequest={() => setOpen('')}
           onDateSelected={(d) => {
-            setValue(d.toLocaleDateString());
+            setValue(d?.toLocaleDateString() ?? 'No date selected');
             setOpen('');
           }}
         />
@@ -547,7 +547,9 @@ export function InlineDates() {
           showHeadline={headline}
           showVariantToggle={variantToggle}
           initialDate="2026-10-16T12:00:00Z"
-          onDateSelected={(d) => setValue(d.toLocaleDateString())}
+          onDateSelected={(d) =>
+            setValue(d?.toLocaleDateString() ?? 'No date selected')
+          }
           modifiers={[M.height(440), M.fillMaxWidth()]}
         />
       )}

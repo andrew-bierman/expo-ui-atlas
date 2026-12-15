@@ -1,11 +1,26 @@
 /** Runtime helpers and compound slots are accounted separately from standalone specimens. */
 export const supportExports: Record<string, Record<string, string>> = {
   universal: {
+    ListForEach:
+      'List child adapter for data-driven rows. The list example uses explicit children.',
     getFieldItemPosition:
       'Internal FieldGroup section-position helper; exercised by the grouped form, not a standalone view.',
   },
   swiftui: {},
   compose: {
+    CompositionLocalProvider:
+      'Provider for nested composition values, with no standalone UI.',
+    DropdownMenuGroup: 'Grouped menu content requires a parent dropdown.',
+    DropdownMenuPopup: 'Menu popup requires an anchor and expanded state.',
+    RangeSlider:
+      'Two-thumb slider. The current single-value specimen does not exercise this API.',
+    SelectableDropdownMenuItem:
+      'Selection state belongs to the parent menu. No standalone example yet.',
+    SplitButtonLayout: 'Layout container for the two split-button slots.',
+    SplitButtonLeadingButton: 'Leading slot within SplitButtonLayout.',
+    SplitButtonTrailingButton: 'Trailing slot within SplitButtonLayout.',
+    TopAppBar:
+      'Screen-level app bar. The atlas uses router navigation and has no standalone specimen yet.',
     DockedSearchBarLeadingIcon:
       'Compound slot rendered as DockedSearchBar.LeadingIcon.',
     DockedSearchBarPlaceholder:

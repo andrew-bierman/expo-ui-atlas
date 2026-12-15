@@ -15,12 +15,13 @@ contents of a compiled archive or replace a native SDK notice audit.
 Some published packages omit license files. These exact upstream files supplement
 the installed package report; they are not synthesized license boilerplate:
 
-- `upstream/metro-v0.87.1-LICENSE.txt`:
-  <https://raw.githubusercontent.com/react/metro/v0.87.1/LICENSE>, matching the
+- `upstream/metro-v0.87.1-LICENSE.txt` matches <https://raw.githubusercontent.com/facebook/metro/v0.87.1/LICENSE>.
+- `upstream/metro-v0.88.2-LICENSE.txt`:
+  <https://raw.githubusercontent.com/facebook/metro/v0.88.2/LICENSE>, matching the
   installed Metro package release tag.
 - `upstream/hermes-LICENSE.txt`:
-  <https://raw.githubusercontent.com/facebook/hermes/d412d3bd851278712c20cca25d094e32641a0465/LICENSE>.
-  The published registry metadata for `hermes-compiler@260318099.0.4` supplies that
+  <https://raw.githubusercontent.com/facebook/hermes/9a115f15785851f4ff2747ebb090ddd066fc8ad2/LICENSE>.
+  The published registry metadata for `hermes-compiler@260318099.0.5` supplies that
   exact `gitHead` commit.
 
 `client-only@0.0.1` and `server-only@0.0.1` publish neither a full license file nor
@@ -37,13 +38,13 @@ substitute the current upstream license without establishing version provenance.
 ## Native prebuilt dependencies
 
 `native-notices.json` pins seven original upstream files under `upstream/native/`
-for React Native 0.88.0's `ReactNativeDependencies.framework`. Its source/version
+for React Native 0.88.2's `ReactNativeDependencies.framework`. Its source/version
 mapping is the tagged React Native prebuild configuration, not the generated
 CocoaPods facade license fields. The generator checks the installed React Native
 version and each local file's SHA-256 before writing the combined notice export.
 An SDK/RN upgrade must reconcile this manifest before regeneration.
 
-The matching standalone Podfile.lock and prebuilt header namespaces identify
+The prior 0.88.0 standalone Podfile.lock and prebuilt header namespaces identify
 Boost 1.84.0, DoubleConversion 1.1.6, fast_float 8.0.0, fmt 12.1.0, glog 0.3.5,
 Folly v2024.11.18.00, and SocketRocket 0.7.1. All eleven package notices generated
 by CocoaPods are already included verbatim in the npm-derived inventory; these

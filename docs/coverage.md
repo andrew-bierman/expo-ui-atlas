@@ -1,6 +1,6 @@
 # Expo UI coverage
 
-Reviewed against installed `@expo/ui 58.0.20`. The atlas contains 65 collections.
+Reviewed against installed `@expo/ui 58.1.2`. The atlas contains 65 collections.
 
 “Live” means the API is represented in a rendered specimen; it does not imply device runtime verification. Compound slots appear through their parent components. Modifier playgrounds show representative variations, not every possible modifier combination.
 
