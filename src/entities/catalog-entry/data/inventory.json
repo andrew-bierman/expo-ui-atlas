@@ -1,5 +1,5 @@
 {
-  "version": "58.1.2",
+  "version": "58.2.0",
   "families": {
     "universal": [
       "BottomSheet",
@@ -107,6 +107,7 @@
       "AlertDialog",
       "AnimatedVisibility",
       "AssistChip",
+      "BackHandler",
       "Badge",
       "BadgedBox",
       "BasicAlertDialog",
