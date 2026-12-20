@@ -1,4 +1,4 @@
-import { router, Stack, useLocalSearchParams } from 'expo-router';
+import { Link, router, Stack, useLocalSearchParams } from 'expo-router';
 import { Platform, ScrollView } from 'react-native';
 import { findEntry } from '../../../entities/catalog-entry';
 import { useTranslation } from '../../../shared/config';
@@ -22,6 +22,11 @@ export function CatalogReferencePage() {
           {t('navigation.done')}
         </Stack.Toolbar.Button>
       </Stack.Toolbar>
+      {Platform.OS === 'web' ? (
+        <Link href={entry ? `/component/${entry.id}` : '/'}>
+          {t(entry ? 'navigation.done' : 'catalog.back')}
+        </Link>
+      ) : null}
       {entry ? (
         <ReferencePanel entryId={entry.id} />
       ) : (

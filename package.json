@@ -28,6 +28,7 @@
     "@typescript-eslint/parser": "^8.71.2",
     "eslint": "^9",
     "eslint-plugin-react-native": "^5.0.0",
+    "happy-dom": "^21.0.4",
     "playwright": "1.57.0",
     "typescript": "~6.0.3"
   },
