@@ -16,7 +16,7 @@ jobs:
       - run: bun run legal:sync --check
       - run: bun run typecheck
       - run: bun test
-      - run: bunx expo install --check
+      - run: CI=1 bunx expo install --check
       - run: bunx expo export --platform all
       - run: bunx playwright install --with-deps chromium
-      - run: xvfb-run -a node scripts/web-e2e.mjs
+      - run: node scripts/web-e2e.mjs
