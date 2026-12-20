@@ -202,12 +202,13 @@ const groups: [CatalogEntryId, string, Category, string, string[]][] = [
     CatalogEntryId.ComposeNavigation,
     'Navigation & toolbar',
     Category.Navigation,
-    'Change destinations and try vibrant floating toolbar actions.',
+    'Change destinations, try vibrant floating toolbar actions, and toggle system back interception.',
     [
       'NavigationBar',
       'NavigationBarItem',
       'HorizontalFloatingToolbar',
       'HorizontalFloatingToolbarFloatingActionButton',
+      'BackHandler',
     ],
   ],
   [

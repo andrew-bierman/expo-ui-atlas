@@ -213,9 +213,29 @@ export function Navigation() {
   const elevation = useKnob(ControlId.Elevation, 3);
   const [tab, setTab] = useState(0);
   const [action, setAction] = useState('Ready');
+  const [interceptBack, setInterceptBack] = useState(false);
+  const [backCount, setBackCount] = useState(0);
   return (
-    <Stage height={280}>
+    <Stage height={360}>
+      <C.BackHandler
+        enabled={interceptBack}
+        onBack={() => {
+          setBackCount((count) => count + 1);
+          setAction('Intercepted back');
+        }}
+      />
       <C.Text>{`${['Explore', 'Saved', 'Settings'][tab]} destination · ${action}`}</C.Text>
+      <C.Row
+        verticalAlignment="center"
+        horizontalArrangement={{ spacedBy: 12 }}
+      >
+        <C.Switch value={interceptBack} onCheckedChange={setInterceptBack} />
+        <C.Text>
+          {interceptBack
+            ? `Intercepting system Back (${backCount})`
+            : `System Back normal (${backCount})`}
+        </C.Text>
+      </C.Row>
       <C.NavigationBar tonalElevation={elevation}>
         {['Explore', 'Saved', 'Settings'].map((s, i) => (
           <C.NavigationBarItem
