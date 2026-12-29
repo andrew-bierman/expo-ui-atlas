@@ -7,9 +7,9 @@ import {
   Picker,
   Text,
 } from '@expo/ui';
-import { router } from 'expo-router';
-import { useState } from 'react';
-import { Platform } from 'react-native';
+import { router, useFocusEffect } from 'expo-router';
+import { useCallback, useState } from 'react';
+import { BackHandler, Platform } from 'react-native';
 import {
   CatalogFilter,
   type Category,
@@ -21,6 +21,7 @@ import {
 } from '../../../entities/catalog-entry';
 import { appConfig, useTranslation } from '../../../shared/config';
 import { NativeSearchBar, SearchField } from '../../../shared/ui';
+import { createCatalogBackHandler } from '../model/back-handler';
 
 export default function Browse() {
   const { t } = useTranslation();
@@ -40,6 +41,35 @@ export default function Browse() {
     query !== '' ||
     family !== CatalogFilter.All ||
     category !== CatalogFilter.All;
+  const clearFilters = useCallback(() => {
+    setQuery('');
+    setSearchResetVersion((version) => version + 1);
+    setFamily(CatalogFilter.All);
+    setCategory(CatalogFilter.All);
+  }, []);
+  const handleBackReset = useCallback(() => {
+    clearFilters();
+    setFiltersOpen(false);
+  }, [clearFilters]);
+
+  useFocusEffect(
+    useCallback(() => {
+      if (Platform.OS !== 'android') {
+        return undefined;
+      }
+      const onHardwareBackPress = createCatalogBackHandler({
+        platformOs: Platform.OS,
+        filtered,
+        filtersOpen,
+        onReset: handleBackReset,
+      });
+      const subscription = BackHandler.addEventListener(
+        'hardwareBackPress',
+        onHardwareBackPress,
+      );
+      return () => subscription.remove();
+    }, [filtered, filtersOpen, handleBackReset]),
+  );
   return (
     <>
       <NativeSearchBar
@@ -88,14 +118,7 @@ export default function Browse() {
           </Collapsible>
           <Text>{t('catalog.collections', { count: results.length })}</Text>
           {filtered ? (
-            <ListItem
-              onPress={() => {
-                setQuery('');
-                setSearchResetVersion((version) => version + 1);
-                setFamily(CatalogFilter.All);
-                setCategory(CatalogFilter.All);
-              }}
-            >
+            <ListItem onPress={clearFilters}>
               {t('catalog.clearFilters')}
             </ListItem>
           ) : null}
