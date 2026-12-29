@@ -87,6 +87,7 @@ Reviewed against installed `@expo/ui 58.1.2`. The atlas contains 65 collections.
 | universal | Host | Live / compound: Host & RNHostView |
 | universal | Icon | Live / compound: Icon |
 | universal | List | Live / compound: List & ListItem |
+| universal | ListForEach | List child adapter for data-driven rows. The list example uses explicit children. |
 | universal | ListItem | Live / compound: List & ListItem |
 | universal | Picker | Live / compound: Picker |
 | universal | RNHostView | Live / compound: Host & RNHostView |
@@ -189,6 +190,7 @@ Reviewed against installed `@expo/ui 58.1.2`. The atlas contains 65 collections.
 | compose | CircularProgressIndicator | Live / compound: Progress & loading |
 | compose | CircularWavyProgressIndicator | Live / compound: Progress & loading |
 | compose | Column | Live / compound: Layout & visibility |
+| compose | CompositionLocalProvider | Provider for nested composition values, with no standalone UI. |
 | compose | ContainedLoadingIndicator | Live / compound: Progress & loading |
 | compose | DatePickerDialog | Live / compound: Date & time dialogs |
 | compose | DateRangePicker | Live / compound: Inline date pickers |
@@ -198,7 +200,9 @@ Reviewed against installed `@expo/ui 58.1.2`. The atlas contains 65 collections.
 | compose | DockedSearchBarLeadingIcon | Live / compound: Search bars |
 | compose | DockedSearchBarPlaceholder | Live / compound: Search bars |
 | compose | DropdownMenu | Live / compound: Menus |
+| compose | DropdownMenuGroup | Grouped menu content requires a parent dropdown. |
 | compose | DropdownMenuItem | Live / compound: Menus |
+| compose | DropdownMenuPopup | Menu popup requires an anchor and expanded state. |
 | compose | ElevatedButton | Live / compound: Buttons |
 | compose | ElevatedCard | Live / compound: Cards & surfaces |
 | compose | EnterTransition | Live / compound: Layout & visibility |
@@ -250,10 +254,12 @@ Reviewed against installed `@expo/ui 58.1.2`. The atlas contains 65 collections.
 | compose | PullToRefreshBox | Live / compound: Lazy lists & refresh |
 | compose | RNHostView | Live / compound: Layout & visibility |
 | compose | RadioButton | Live / compound: Checkboxes & switches |
+| compose | RangeSlider | Two-thumb slider. The current single-value specimen does not exercise this API. |
 | compose | Row | Live / compound: Layout & visibility |
 | compose | SearchBar | Live / compound: Search bars |
 | compose | SearchBarPlaceholder | Live / compound: Search bars |
 | compose | SegmentedButton | Live / compound: Segmented buttons |
+| compose | SelectableDropdownMenuItem | Selection state belongs to the parent menu. No standalone example yet. |
 | compose | Shape | Live / compound: Images, icons & shapes |
 | compose | SingleChoiceSegmentedButtonRow | Live / compound: Segmented buttons |
 | compose | Slider | Live / compound: Sliders |
@@ -261,6 +267,9 @@ Reviewed against installed `@expo/ui 58.1.2`. The atlas contains 65 collections.
 | compose | Snackbar | Live / compound: Snackbar & tooltip |
 | compose | SnackbarHost | Live / compound: Snackbar & tooltip |
 | compose | Spacer | Live / compound: Layout & visibility |
+| compose | SplitButtonLayout | Layout container for the two split-button slots. |
+| compose | SplitButtonLeadingButton | Leading slot within SplitButtonLayout. |
+| compose | SplitButtonTrailingButton | Trailing slot within SplitButtonLayout. |
 | compose | SuggestionChip | Live / compound: Chips |
 | compose | Surface | Live / compound: Cards & surfaces |
 | compose | Switch | Live / compound: Checkboxes & switches |
@@ -272,6 +281,7 @@ Reviewed against installed `@expo/ui 58.1.2`. The atlas contains 65 collections.
 | compose | TimePickerDialog | Live / compound: Date & time dialogs |
 | compose | ToggleButton | Live / compound: Checkboxes & switches |
 | compose | TooltipBox | Live / compound: Snackbar & tooltip |
+| compose | TopAppBar | Screen-level app bar. The atlas uses router navigation and has no standalone specimen yet. |
 | compose | TriStateCheckbox | Live / compound: Checkboxes & switches |
 | compose | Trigger | Live / compound: Menus |
 | compose | VerticalDivider | Live / compound: Layout & visibility |
