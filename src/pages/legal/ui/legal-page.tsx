@@ -53,10 +53,20 @@ export function LegalPage() {
         }}
       >
         {Platform.OS === 'web' ? (
-          <Link href="/">{t('navigation.done')}</Link>
+          <Link
+            href="/"
+            accessibilityRole="link"
+            accessibilityLabel={t('navigation.done')}
+          >
+            {t('navigation.done')}
+          </Link>
         ) : null}
         {Platform.OS === 'web' && document === LegalDocumentId.Notices ? (
-          <Link href={appConfig.publicResources.dependencyNotices}>
+          <Link
+            href={appConfig.publicResources.dependencyNotices}
+            accessibilityRole="link"
+            accessibilityLabel={t('legal.shareNotices')}
+          >
             {t('legal.shareNotices')}
           </Link>
         ) : null}
