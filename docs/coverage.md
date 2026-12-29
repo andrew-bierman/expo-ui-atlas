@@ -18,7 +18,7 @@ Reviewed against installed `@expo/ui 58.2.0`. The atlas contains 65 collections.
 | universal | Row, Column & Spacer | Layout | Row, Column, Spacer |
 | universal | Collapsible | Presentation | Collapsible |
 | universal | FieldGroup | Inputs | FieldGroup |
-| universal | List & ListItem | Content | List, ListItem |
+| universal | List & ListItem | Content | List, ListForEach, ListItem |
 | universal | ScrollView | Layout | ScrollView |
 | universal | Host & RNHostView | Layout | Host, RNHostView |
 | universal | BottomSheet | Presentation | BottomSheet |
@@ -50,13 +50,13 @@ Reviewed against installed `@expo/ui 58.2.0`. The atlas contains 65 collections.
 | swiftui | Specialized native contexts | Layout | AccessoryWidgetBackground, ArrangementView, ConcentricRectangle, EdgeCornerStyle, withAnimation, useWorkletCallback |
 | compose | Material colors | Modifiers | useMaterialColors, isDynamicColorAvailable |
 | compose | Recycled lazy items | Layout | LazyItems |
-| compose | Buttons | Actions | Button, FilledTonalButton, OutlinedButton, ElevatedButton, TextButton |
+| compose | Buttons | Actions | Button, FilledTonalButton, OutlinedButton, ElevatedButton, TextButton, SplitButtonLayout, SplitButtonLeadingButton, SplitButtonTrailingButton |
 | compose | Icon buttons | Actions | IconButton, FilledIconButton, FilledTonalIconButton, OutlinedIconButton |
 | compose | Floating actions | Actions | FloatingActionButton, SmallFloatingActionButton, LargeFloatingActionButton, ExtendedFloatingActionButton |
 | compose | Checkboxes & switches | Selection | Checkbox, TriStateCheckbox, Switch, SwitchThumbContent, useNativeState, SyncSwitch, RadioButton, ToggleButton, IconToggleButton, FilledIconToggleButton, OutlinedIconToggleButton |
 | compose | Segmented buttons | Selection | SegmentedButton, SingleChoiceSegmentedButtonRow, MultiChoiceSegmentedButtonRow |
 | compose | Chips | Selection | AssistChip, FilterChip, InputChip, SuggestionChip |
-| compose | Sliders | Inputs | Slider, VerticalSlider |
+| compose | Sliders | Inputs | Slider, RangeSlider, VerticalSlider |
 | compose | Text fields | Inputs | TextField, OutlinedTextField, BasicTextField |
 | compose | Progress & loading | Feedback | LinearProgressIndicator, CircularProgressIndicator, LinearWavyProgressIndicator, CircularWavyProgressIndicator, LoadingIndicator, ContainedLoadingIndicator |
 | compose | Cards & surfaces | Content | Text, Card, ElevatedCard, OutlinedCard, Surface, ListItem |
@@ -64,7 +64,7 @@ Reviewed against installed `@expo/ui 58.2.0`. The atlas contains 65 collections.
 | compose | Layout & visibility | Layout | Box, Row, Column, FlowRow, Spacer, HorizontalDivider, VerticalDivider, AnimatedVisibility, EnterTransition, ExitTransition, RNHostView |
 | compose | Modifier playground | Modifiers | Host |
 | compose | Dialogs & bottom sheets | Presentation | AlertDialog, BasicAlertDialog, ModalBottomSheet |
-| compose | Menus | Presentation | DropdownMenu, Items, Trigger, DropdownMenuItem, ExposedDropdownMenuBox, ExposedDropdownMenu |
+| compose | Menus | Presentation | DropdownMenu, DropdownMenuPopup, DropdownMenuGroup, Items, Trigger, DropdownMenuItem, SelectableDropdownMenuItem, ExposedDropdownMenuBox, ExposedDropdownMenu |
 | compose | Search bars | Inputs | SearchBar, SearchBarPlaceholder, ExpandedFullScreenSearchBar, DockedSearchBar, DockedSearchBarLeadingIcon, DockedSearchBarPlaceholder |
 | compose | Navigation & toolbar | Navigation | NavigationBar, NavigationBarItem, HorizontalFloatingToolbar, HorizontalFloatingToolbarFloatingActionButton, BackHandler |
 | compose | Horizontal pager | Navigation | HorizontalPager |
@@ -87,7 +87,7 @@ Reviewed against installed `@expo/ui 58.2.0`. The atlas contains 65 collections.
 | universal | Host | Live / compound: Host & RNHostView |
 | universal | Icon | Live / compound: Icon |
 | universal | List | Live / compound: List & ListItem |
-| universal | ListForEach | List child adapter for data-driven rows. The list example uses explicit children. |
+| universal | ListForEach | Live / compound: List & ListItem |
 | universal | ListItem | Live / compound: List & ListItem |
 | universal | Picker | Live / compound: Picker |
 | universal | RNHostView | Live / compound: Host & RNHostView |
@@ -201,9 +201,9 @@ Reviewed against installed `@expo/ui 58.2.0`. The atlas contains 65 collections.
 | compose | DockedSearchBarLeadingIcon | Live / compound: Search bars |
 | compose | DockedSearchBarPlaceholder | Live / compound: Search bars |
 | compose | DropdownMenu | Live / compound: Menus |
-| compose | DropdownMenuGroup | Grouped menu content requires a parent dropdown. |
+| compose | DropdownMenuGroup | Live / compound: Menus |
 | compose | DropdownMenuItem | Live / compound: Menus |
-| compose | DropdownMenuPopup | Menu popup requires an anchor and expanded state. |
+| compose | DropdownMenuPopup | Live / compound: Menus |
 | compose | ElevatedButton | Live / compound: Buttons |
 | compose | ElevatedCard | Live / compound: Cards & surfaces |
 | compose | EnterTransition | Live / compound: Layout & visibility |
@@ -255,12 +255,12 @@ Reviewed against installed `@expo/ui 58.2.0`. The atlas contains 65 collections.
 | compose | PullToRefreshBox | Live / compound: Lazy lists & refresh |
 | compose | RNHostView | Live / compound: Layout & visibility |
 | compose | RadioButton | Live / compound: Checkboxes & switches |
-| compose | RangeSlider | Two-thumb slider. The current single-value specimen does not exercise this API. |
+| compose | RangeSlider | Live / compound: Sliders |
 | compose | Row | Live / compound: Layout & visibility |
 | compose | SearchBar | Live / compound: Search bars |
 | compose | SearchBarPlaceholder | Live / compound: Search bars |
 | compose | SegmentedButton | Live / compound: Segmented buttons |
-| compose | SelectableDropdownMenuItem | Selection state belongs to the parent menu. No standalone example yet. |
+| compose | SelectableDropdownMenuItem | Live / compound: Menus |
 | compose | Shape | Live / compound: Images, icons & shapes |
 | compose | SingleChoiceSegmentedButtonRow | Live / compound: Segmented buttons |
 | compose | Slider | Live / compound: Sliders |
@@ -268,9 +268,9 @@ Reviewed against installed `@expo/ui 58.2.0`. The atlas contains 65 collections.
 | compose | Snackbar | Live / compound: Snackbar & tooltip |
 | compose | SnackbarHost | Live / compound: Snackbar & tooltip |
 | compose | Spacer | Live / compound: Layout & visibility |
-| compose | SplitButtonLayout | Layout container for the two split-button slots. |
-| compose | SplitButtonLeadingButton | Leading slot within SplitButtonLayout. |
-| compose | SplitButtonTrailingButton | Trailing slot within SplitButtonLayout. |
+| compose | SplitButtonLayout | Live / compound: Buttons |
+| compose | SplitButtonLeadingButton | Live / compound: Buttons |
+| compose | SplitButtonTrailingButton | Live / compound: Buttons |
 | compose | SuggestionChip | Live / compound: Chips |
 | compose | Surface | Live / compound: Cards & surfaces |
 | compose | Switch | Live / compound: Checkboxes & switches |

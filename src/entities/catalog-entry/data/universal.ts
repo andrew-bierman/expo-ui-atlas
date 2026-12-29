@@ -119,9 +119,9 @@ export const universalEntries: CatalogEntry[] = [
   entry(
     CatalogEntryId.UniversalList,
     'List & ListItem',
-    'Tappable rows with leading, trailing, and supporting content.',
+    'Data-driven tappable rows with leading, trailing, and supporting content.',
     Category.Content,
-    ['List', 'ListItem'],
+    ['List', 'ListForEach', 'ListItem'],
     ['row', 'selection', 'slots'],
   ),
   entry(
