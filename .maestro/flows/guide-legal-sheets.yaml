@@ -1,0 +1,97 @@
+appId: ${APP_ID}
+name: Guide tab and legal document sheets navigation and dismissal
+---
+- runFlow: ../support/open.yaml
+# Switch to the Guide tab and verify top-level overview and platform-scoped family counts.
+- tapOn: Guide
+- waitForAnimationToEnd
+- assertVisible: Expo UI Atlas
+- assertVisible: Explore native components, ready-made variants, and optional customization.
+- runFlow:
+    when:
+      platform: ios
+    commands:
+      - assertVisible: '(?i)Universal · 14 collections'
+      - assertVisible: '(?i)SwiftUI · 26 collections'
+      - assertNotVisible: '(?i)Compose ·.*'
+- runFlow:
+    when:
+      platform: android
+    commands:
+      - assertVisible: '(?i)Universal · 14 collections'
+      - assertVisible: '(?i)Compose · 25 collections'
+      - assertNotVisible: '(?i)SwiftUI ·.*'
+- takeScreenshot: guide-overview
+# Verify the official documentation action row is reachable clear of the native tab bar.
+- scrollUntilVisible:
+    element: Open SDK 58 Expo UI documentation
+    visibilityPercentage: 100
+    centerElement: true
+- assertVisible: Open SDK 58 Expo UI documentation
+# Open the Privacy policy legal sheet via its testID, verify content, and dismiss.
+- scrollUntilVisible:
+    element:
+      id: guide-privacy
+    visibilityPercentage: 100
+    centerElement: true
+- tapOn:
+    id: guide-privacy
+- waitForAnimationToEnd
+- assertVisible: Privacy policy
+- assertVisible: Expo UI Atlas privacy policy
+- assertVisible: Policy version.*
+- scrollUntilVisible:
+    element: Information handled by the app
+- assertVisible: Information handled by the app
+- takeScreenshot: guide-legal-privacy
+- tapOn: Done
+- waitForAnimationToEnd
+- assertNotVisible: Expo UI Atlas privacy policy
+- assertVisible:
+    id: guide-privacy
+# Open the Support legal sheet via its testID, verify content, and dismiss.
+- scrollUntilVisible:
+    element:
+      id: guide-support
+    visibilityPercentage: 100
+    centerElement: true
+- tapOn:
+    id: guide-support
+- waitForAnimationToEnd
+- assertVisible: Support
+- assertVisible: Expo UI Atlas support
+- scrollUntilVisible:
+    element: Common questions
+- assertVisible: Common questions
+- takeScreenshot: guide-legal-support
+- tapOn: Done
+- waitForAnimationToEnd
+- assertNotVisible: Expo UI Atlas support
+- assertVisible:
+    id: guide-support
+# Open the Open-source notices legal sheet via its testID, verify toolbar/content, and dismiss.
+- scrollUntilVisible:
+    element:
+      id: guide-notices
+    visibilityPercentage: 100
+    centerElement: true
+- tapOn:
+    id: guide-notices
+- waitForAnimationToEnd
+- assertVisible: Open-source notices
+- assertVisible: Export dependency notices
+- assertVisible: Expo UI Atlas.*
+- scrollUntilVisible:
+    element: Expo documentation
+- assertVisible: Expo documentation
+- takeScreenshot: guide-legal-notices
+- tapOn: Done
+- waitForAnimationToEnd
+- assertNotVisible: Export dependency notices
+- assertVisible:
+    id: guide-notices
+# Return to the Catalog tab and confirm the catalog remains intact.
+- tapOn: Catalog
+- runFlow: ../support/visible-catalog.yaml
+- assertVisible:
+    id: catalog-u-button

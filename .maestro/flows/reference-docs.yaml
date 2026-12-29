@@ -1,0 +1,88 @@
+appId: ${APP_ID}
+name: Reference documentation sheet navigation and dismissal
+---
+- runFlow: ../support/open.yaml
+# Open a universal collection and verify its reference sheet structure and dismissal.
+- tapOn:
+    id: catalog-u-button
+- waitForAnimationToEnd
+- assertVisible: Docs
+- tapOn: Docs
+- waitForAnimationToEnd
+- assertVisible: Button docs
+- assertVisible: 'Official Expo documentation · SDK 58\.0\.0.*'
+- assertVisible: Open official page ↗
+- assertVisible: Read this reference on the official website.
+# Switch between bundled reference topic pills within the sheet.
+- tapOn: Universal
+- assertVisible: Open official page ↗
+- assertVisible: Read this reference on the official website.
+- tapOn: Button
+- assertVisible: Read this reference on the official website.
+# Scroll to the bundled Expo documentation MIT license notice.
+- scrollUntilVisible:
+    element: MIT License
+- assertVisible: MIT License
+- takeScreenshot: reference-docs-universal
+# Dismiss the sheet and confirm return to the Button detail screen.
+- tapOn: Done
+- waitForAnimationToEnd
+- assertNotVisible: Button docs
+- assertVisible: Docs
+- assertVisible: Customize
+# Return to the catalog to inspect a platform-native collection with inline reference docs.
+- runFlow:
+    when:
+      platform: ios
+    commands:
+      - tapOn:
+          id: BackButton
+      - runFlow: ../support/visible-catalog.yaml
+      - scrollUntilVisible:
+          element:
+            id: catalog-swiftui-buttons
+          visibilityPercentage: 100
+      - tapOn:
+          id: catalog-swiftui-buttons
+      - waitForAnimationToEnd
+      - tapOn: Docs
+      - waitForAnimationToEnd
+      - assertVisible: Buttons & control groups docs
+      - assertVisible: 'Official Expo documentation · SDK 58\.0\.0.*'
+      - assertVisible: A SwiftUI Button component for displaying native buttons.
+      - tapOn: ControlGroup
+      - assertVisible: A SwiftUI ControlGroup component for grouping interactive controls.
+      - tapOn: SwiftUI
+      - assertVisible: SwiftUI components for building native iOS interfaces.*
+      - takeScreenshot: reference-docs-inline-ios
+      - tapOn: Done
+      - waitForAnimationToEnd
+      - assertNotVisible: Buttons & control groups docs
+      - assertVisible: Docs
+      - assertVisible: Customize
+- runFlow:
+    when:
+      platform: android
+    commands:
+      - back
+      - runFlow: ../support/visible-catalog.yaml
+      - scrollUntilVisible:
+          element:
+            id: catalog-compose-buttons
+          visibilityPercentage: 100
+      - tapOn:
+          id: catalog-compose-buttons
+      - waitForAnimationToEnd
+      - tapOn: Docs
+      - waitForAnimationToEnd
+      - assertVisible: Buttons docs
+      - assertVisible: 'Official Expo documentation · SDK 58\.0\.0.*'
+      - assertVisible: Jetpack Compose Button components for displaying native Material3 buttons.
+      - tapOn: Jetpack Compose
+      - assertVisible: Jetpack Compose components for building native Android interfaces.*
+      - takeScreenshot: reference-docs-inline-android
+      - tapOn: Done
+      - waitForAnimationToEnd
+      - assertNotVisible: Buttons docs
+      - assertVisible: Docs
+      - assertVisible: Customize
