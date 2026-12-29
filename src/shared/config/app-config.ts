@@ -2,6 +2,7 @@ import type { MaterialIcon, SFSymbolIcon } from 'expo-router/native-tabs';
 
 export enum AppLocale {
   English = 'en',
+  Es = 'es',
 }
 export enum TabRoute {
   Catalog = '(catalog)',
