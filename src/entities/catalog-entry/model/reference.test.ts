@@ -77,4 +77,16 @@ test('inline references exclude other-platform content without rewriting origina
   for (const page of referencesForEntry(CatalogEntryId.SwiftUIButtons))
     expect(canReadReferenceInline(page, CatalogPlatform.Android)).toBe(false);
   expect(canReadReferenceInline(shared, 'unsupported')).toBe(false);
+  expect(canReadReferenceInline(shared, CatalogPlatform.Web)).toBe(true);
+  for (const page of referencesForEntry(CatalogEntryId.SwiftUIButtons))
+    expect(canReadReferenceInline(page, CatalogPlatform.Web)).toBe(false);
+});
+
+test('findReference normalizes index.md, trailing slashes, and hash fragments', () => {
+  const page = referencesForEntry(CatalogEntryId.UniversalButton)[0];
+  expect(page).toBeDefined();
+  if (!page) throw new Error('Missing universal button reference');
+  expect(findReference(`${page.id}/index.md#props`)?.id).toBe(page.id);
+  expect(findReference(`${page.id}/#top`)?.id).toBe(page.id);
+  expect(findReference(`${page.id}.md`)?.id).toBe(page.id);
 });
