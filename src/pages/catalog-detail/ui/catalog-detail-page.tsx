@@ -19,7 +19,9 @@ export default function Detail() {
         <Notice title={t('catalog.notFound')}>
           {t('catalog.notFoundBody')}
         </Notice>
-        <Link href="/">{t('catalog.back')}</Link>
+        <Link href="/" accessibilityRole="link" accessibilityLabel={t('catalog.back')}>
+          {t('catalog.back')}
+        </Link>
       </ScrollView>
     );
   const examples =
@@ -43,10 +45,20 @@ export default function Detail() {
       </Stack.Toolbar>
       {Platform.OS === 'web' ? (
         <>
-          <Link href={`/playground/${entry.id}`}>
+          <Link
+            href={`/playground/${entry.id}`}
+            accessibilityRole="link"
+            accessibilityLabel={t('navigation.customize')}
+          >
             {t('navigation.customize')}
           </Link>
-          <Link href={`/reference/${entry.id}`}>{t('navigation.docs')}</Link>
+          <Link
+            href={`/reference/${entry.id}`}
+            accessibilityRole="link"
+            accessibilityLabel={t('navigation.docs')}
+          >
+            {t('navigation.docs')}
+          </Link>
         </>
       ) : null}
       <ExampleGallery

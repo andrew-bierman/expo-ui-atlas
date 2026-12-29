@@ -7,7 +7,13 @@ export default function NotFound() {
   return (
     <View style={{ padding: 24, gap: 20 }}>
       <Notice title={t('notFound.title')}>{t('notFound.body')}</Notice>
-      <Link href="/">{t('notFound.back')}</Link>
+      <Link
+        href="/"
+        accessibilityRole="link"
+        accessibilityLabel={t('notFound.back')}
+      >
+        {t('notFound.back')}
+      </Link>
     </View>
   );
 }
