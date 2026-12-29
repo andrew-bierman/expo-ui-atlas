@@ -89,4 +89,32 @@ test('JSON configurations validate known controls and do not accept arbitrary na
   expect(parseTuning(controls, '{"style":"text","size":27}')).toEqual({
     values: { style: 'text', size: 25, enabled: true },
   });
+  expect(parseTuning(controls, 'null')).toEqual({
+    error: 'Use a JSON object of control values.',
+  });
+  expect(parseTuning(controls, '{"size":null}')).toEqual({
+    error: 'Unsupported value for size',
+  });
+});
+test('defaultTuning omits nativeDefault range controls and updateTuning ignores non-finite numbers', () => {
+  const withNativeDefault = [
+    ...controls,
+    {
+      id: 'radius',
+      label: 'Radius',
+      type: ControlType.Range,
+      min: 0,
+      max: 24,
+      step: 2,
+      defaultValue: 8,
+      nativeDefault: true,
+    },
+  ];
+  expect(defaultTuning(withNativeDefault)).not.toHaveProperty('radius');
+  const values = defaultTuning(controls);
+  expect(updateTuning(controls, values, 'size', Number.NaN)).toBe(values);
+  expect(updateTuning(controls, values, 'size', Number.POSITIVE_INFINITY)).toBe(
+    values,
+  );
+  expect(updateTuning(controls, values, 'unknown', 10)).toBe(values);
 });
