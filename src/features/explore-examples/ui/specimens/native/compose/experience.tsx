@@ -104,12 +104,16 @@ export function Dialogs() {
     </Stage>
   );
 }
+const sortOptions = ['Newest', 'Oldest', 'Popular'] as const;
+
 export function Menus() {
   const enabled = useKnob(ControlId.Enabled, true);
   const [expanded, setExpanded] = useState(false);
+  const [selectableExpanded, setSelectableExpanded] = useState(false);
   const [selected, setSelected] = useState('Comfort');
+  const [sortOrder, setSortOrder] = useState<string>(sortOptions[0]);
   return (
-    <Stage height={280}>
+    <Stage height={360}>
       <C.DropdownMenu>
         <C.DropdownMenu.Trigger>
           <C.Button>Open anchored menu</C.Button>
@@ -128,7 +132,42 @@ export function Menus() {
           ))}
         </C.DropdownMenu.Items>
       </C.DropdownMenu>
-      <C.Text>{`Density: ${selected}`}</C.Text>
+      <C.Text>{`Density: ${selected} · Sort: ${sortOrder}`}</C.Text>
+      <C.Box>
+        <C.OutlinedButton onClick={() => setSelectableExpanded(true)}>
+          <C.Text>{`Sort: ${sortOrder}`}</C.Text>
+        </C.OutlinedButton>
+        <C.DropdownMenuPopup
+          expanded={selectableExpanded}
+          onDismissRequest={() => setSelectableExpanded(false)}
+        >
+          <C.DropdownMenuGroup shapes={{ index: 0, count: 1 }}>
+            {sortOptions.map((option, index) => (
+              <C.SelectableDropdownMenuItem
+                key={option}
+                enabled={enabled}
+                selected={sortOrder === option}
+                shapes={{ index, count: sortOptions.length }}
+                onClick={() => {
+                  setSortOrder(option);
+                  setSelectableExpanded(false);
+                }}
+              >
+                <C.SelectableDropdownMenuItem.Text>
+                  <C.Text>{option}</C.Text>
+                </C.SelectableDropdownMenuItem.Text>
+                <C.SelectableDropdownMenuItem.SelectedLeadingIcon>
+                  <C.Icon
+                    source={require('./spark.xml')}
+                    size={20}
+                    contentDescription="Selected"
+                  />
+                </C.SelectableDropdownMenuItem.SelectedLeadingIcon>
+              </C.SelectableDropdownMenuItem>
+            ))}
+          </C.DropdownMenuGroup>
+        </C.DropdownMenuPopup>
+      </C.Box>
       <C.ExposedDropdownMenuBox
         expanded={expanded}
         onExpandedChange={setExpanded}

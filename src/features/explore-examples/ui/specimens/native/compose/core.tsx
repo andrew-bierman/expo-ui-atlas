@@ -44,6 +44,8 @@ export function Mark() {
     />
   );
 }
+const splitOptions = ['Schedule send', 'Save draft', 'Share copy'] as const;
+
 export function Buttons() {
   const enabled = useKnob(ControlId.Enabled, true);
   const label = useKnob(ControlId.Label, 'Explore');
@@ -51,10 +53,15 @@ export function Buttons() {
   const custom = useKnob(ControlId.CustomColor, false);
   const radius = useKnob(ControlId.Radius, 24);
   const [count, setCount] = useState(0);
-  const click = () => setCount(count + 1);
+  const [splitMenuOpen, setSplitMenuOpen] = useState(false);
+  const [splitChoice, setSplitChoice] = useState('Primary');
+  const click = () => setCount((current) => current + 1);
+  const colors = custom
+    ? { containerColor: '#236b55', contentColor: '#ffffff' }
+    : undefined;
   return (
-    <Stage height={340 + padding * 7}>
-      <C.Text>{`Action count: ${count}`}</C.Text>
+    <Stage height={430 + padding * 7}>
+      <C.Text>{`Action count: ${count} · Split: ${splitChoice}`}</C.Text>
       {[
         { name: 'Button', component: C.Button },
         { name: 'FilledTonalButton', component: C.FilledTonalButton },
@@ -80,15 +87,64 @@ export function Buttons() {
               bottomEnd: radius,
             },
           })}
-          colors={
-            custom
-              ? { containerColor: '#236b55', contentColor: '#ffffff' }
-              : undefined
-          }
+          colors={colors}
         >
           {`${['Filled', 'Tonal', 'Outlined', 'Elevated', 'Text'][i]} · ${label}`}
         </Button>
       ))}
+      <C.SplitButtonLayout>
+        <C.SplitButtonLayout.LeadingButton>
+          <C.SplitButtonLeadingButton
+            enabled={enabled}
+            colors={colors}
+            onClick={() => {
+              setSplitChoice(label);
+              click();
+            }}
+          >
+            <C.Text>{`Split · ${label}`}</C.Text>
+          </C.SplitButtonLeadingButton>
+        </C.SplitButtonLayout.LeadingButton>
+        <C.SplitButtonLayout.TrailingButton>
+          <C.DropdownMenu
+            expanded={splitMenuOpen}
+            onDismissRequest={() => setSplitMenuOpen(false)}
+          >
+            <C.DropdownMenu.Trigger>
+              <C.SplitButtonTrailingButton
+                checked={splitMenuOpen}
+                enabled={enabled}
+                colors={colors}
+                onCheckedChange={setSplitMenuOpen}
+              >
+                <C.Icon
+                  source={require('./spark.xml')}
+                  size={20}
+                  contentDescription="More split button actions"
+                  modifiers={[M.rotate(splitMenuOpen ? 180 : 0)]}
+                />
+              </C.SplitButtonTrailingButton>
+            </C.DropdownMenu.Trigger>
+            <C.DropdownMenu.Items>
+              {splitOptions.map((option) => (
+                <C.DropdownMenuItem
+                  key={option}
+                  enabled={enabled}
+                  onClick={() => {
+                    setSplitChoice(option);
+                    setSplitMenuOpen(false);
+                    click();
+                  }}
+                >
+                  <C.DropdownMenuItem.Text>
+                    <C.Text>{option}</C.Text>
+                  </C.DropdownMenuItem.Text>
+                </C.DropdownMenuItem>
+              ))}
+            </C.DropdownMenu.Items>
+          </C.DropdownMenu>
+        </C.SplitButtonLayout.TrailingButton>
+      </C.SplitButtonLayout>
       <C.Button enabled={false}>Disabled</C.Button>
     </Stage>
   );
@@ -390,8 +446,14 @@ export function Sliders() {
   const reverse = useKnob(ControlId.Reverse, true);
   const limited = useKnob(ControlId.Limited, false);
   const [value, setValue] = useState(0.4);
+  const [range, setRange] = useState<C.RangeSliderRange>({
+    start: 0.2,
+    endInclusive: 0.8,
+  });
+  const clampedStart = Math.min(range.start, max);
+  const clampedEnd = Math.min(Math.max(range.endInclusive, clampedStart), max);
   return (
-    <Stage height={400}>
+    <Stage height={490}>
       <C.Text>{`Value: ${Math.min(value, max).toFixed(2)} / ${max}`}</C.Text>
       <C.Slider
         value={Math.min(value, max)}
@@ -408,6 +470,16 @@ export function Sliders() {
         lowerLimit={limited ? max * 0.2 : undefined}
         upperLimit={limited ? max * 0.8 : undefined}
         onValueChange={setValue}
+        modifiers={[M.fillMaxWidth()]}
+      />
+      <C.Text>{`Range: ${clampedStart.toFixed(2)} – ${clampedEnd.toFixed(2)} / ${max}`}</C.Text>
+      <C.RangeSlider
+        startValue={clampedStart}
+        endValue={clampedEnd}
+        trackRange={{ start: 0, endInclusive: max }}
+        steps={steps}
+        enabled={enabled}
+        onValueChange={setRange}
         modifiers={[M.fillMaxWidth()]}
       />
       <C.Slider value={0.65} enabled={false} modifiers={[M.fillMaxWidth()]} />

@@ -4,6 +4,7 @@ import {
   Column,
   FieldGroup,
   List,
+  ListForEach,
   ListItem,
   RNHostView,
   Row,
@@ -12,7 +13,7 @@ import {
   Switch,
   Text,
 } from '@expo/ui';
-import { useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { Text as RNText, View } from 'react-native';
 import { useTheme } from '../../../../../shared/theme';
 import { ControlId } from '../../../model/control-identifiers';
@@ -157,6 +158,15 @@ export function SettingsForm() {
     </SpecimenHost>
   );
 }
+interface TrailRoute {
+  id: string;
+  name: string;
+  distanceKm: number;
+}
+
+const routeTitles = ['Alpine trail', 'River crossing', 'Forest loop'] as const;
+const routeKey = (route: TrailRoute) => route.id;
+
 export function Lists() {
   const t = useTheme();
   const [selected, setSelected] = useState('None');
@@ -165,36 +175,46 @@ export function Lists() {
   const leading = useKnob(ControlId.Leading, true);
   const trailing = useKnob(ControlId.Trailing, true);
   const supporting = useKnob(ControlId.Supporting, true);
+  const routes = useMemo<TrailRoute[]>(
+    () =>
+      Array.from({ length: rows }, (_, i) => ({
+        id: `route-${i + 1}`,
+        name: `${routeTitles[i % routeTitles.length] ?? 'Trail'} ${i + 1}`,
+        distanceKm: i + 2,
+      })),
+    [rows],
+  );
+  const renderRoute = useCallback(
+    ({ item, index }: { item: TrailRoute; index: number }) => (
+      <ListItem
+        onPress={() => setSelected(item.name)}
+        supportingText={
+          supporting ? `${item.distanceKm} km · Tap to select` : undefined
+        }
+      >
+        <Text>{item.name}</Text>
+        {leading && (
+          <ListItem.Leading>
+            <Text>{String(index + 1).padStart(2, '0')}</Text>
+          </ListItem.Leading>
+        )}
+        {trailing && (
+          <ListItem.Trailing>
+            <Text>{selected === item.name ? '✓' : '→'}</Text>
+          </ListItem.Trailing>
+        )}
+      </ListItem>
+    ),
+    [leading, selected, supporting, trailing],
+  );
   return (
     <View style={{ gap: 12 }}>
       <RNText style={{ color: t.text }}>Last opened: {selected}</RNText>
       <SpecimenHost style={{ height, width: '100%' }} ignoreSafeArea="all">
         <List>
-          {Array.from(
-            { length: rows },
-            (_, i) =>
-              `${['Alpine trail', 'River crossing', 'Forest loop'][i % 3]} ${i + 1}`,
-          ).map((name, i) => (
-            <ListItem
-              key={name}
-              onPress={() => setSelected(name)}
-              supportingText={
-                supporting ? `${i + 2} km · Tap to select` : undefined
-              }
-            >
-              <Text>{name}</Text>
-              {leading && (
-                <ListItem.Leading>
-                  <Text>{String(i + 1).padStart(2, '0')}</Text>
-                </ListItem.Leading>
-              )}
-              {trailing && (
-                <ListItem.Trailing>
-                  <Text>{selected === name ? '✓' : '→'}</Text>
-                </ListItem.Trailing>
-              )}
-            </ListItem>
-          ))}
+          <ListForEach data={routes} keyExtractor={routeKey}>
+            {renderRoute}
+          </ListForEach>
         </List>
       </SpecimenHost>
     </View>
