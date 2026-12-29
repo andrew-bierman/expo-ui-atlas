@@ -1,4 +1,4 @@
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import {
   catalog,
   contextualSwiftExports,
@@ -71,4 +71,10 @@ lines.push(
   'Run `bun scripts/ui-inventory.ts` after an intentional SDK upgrade, reconcile new exports, then `bun scripts/coverage-report.ts`. `bun test` fails if installed exports drift or metadata lacks renderer registration.',
   '',
 );
-writeFileSync('docs/coverage.md', lines.join('\n'));
+const output = lines.join('\n');
+if (process.argv.includes('--check')) {
+  if (readFileSync('docs/coverage.md', 'utf8') !== output)
+    throw new Error(
+      'Coverage report is stale. Run bun scripts/coverage-report.ts.',
+    );
+} else writeFileSync('docs/coverage.md', output);

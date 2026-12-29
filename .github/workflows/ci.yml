@@ -1,5 +1,10 @@
 name: Quality
 on: [push, pull_request]
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   quality:
     runs-on: ubuntu-24.04
@@ -14,9 +19,12 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun run check
       - run: bun run legal:sync --check
+      - run: bun scripts/coverage-report.ts --check
+      - run: bun scripts/variant-report.ts --check
       - run: bun run typecheck
       - run: bun test
       - run: bunx expo install --check
+      - run: bunx expo-doctor
       - run: bunx expo export --platform all
       - run: bunx playwright install --with-deps chromium
       - run: xvfb-run -a node scripts/web-e2e.mjs

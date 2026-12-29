@@ -15,4 +15,10 @@ for (const [family, entries] of Object.entries(sections)) {
     report += `| ${id} | ${controls.map((control) => `${control.label}: ${control.type === ControlType.Select ? control.options.join(' / ') : control.type === ControlType.Range ? `${control.min}–${control.max}, step ${control.step}` : control.type === ControlType.Toggle ? 'on / off' : 'editable text'}`).join('; ')} |\n`;
   }
 }
-await Bun.write(new URL('../docs/variants.md', import.meta.url), report);
+const target = new URL('../docs/variants.md', import.meta.url);
+if (process.argv.includes('--check')) {
+  if ((await Bun.file(target).text()) !== report)
+    throw new Error(
+      'Variant report is stale. Run bun scripts/variant-report.ts.',
+    );
+} else await Bun.write(target, report);
