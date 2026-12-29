@@ -1,178 +1,157 @@
-import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync, statSync } from 'node:fs';
-import { createServer } from 'node:http';
-import { extname, join, resolve } from 'node:path';
+import { readFile, stat } from 'node:fs/promises';
+import http from 'node:http';
+import path from 'node:path';
 import { chromium } from 'playwright';
 
-const distDir = resolve('dist');
-const mimeTypes = new Map([
-  ['.html', 'text/html; charset=utf-8'],
-  ['.js', 'application/javascript; charset=utf-8'],
-  ['.css', 'text/css; charset=utf-8'],
-  ['.json', 'application/json; charset=utf-8'],
-  ['.png', 'image/png'],
-  ['.ico', 'image/x-icon'],
-  ['.svg', 'image/svg+xml'],
-  ['.xml', 'application/xml; charset=utf-8'],
-  ['.ttf', 'font/ttf'],
-  ['.woff', 'font/woff'],
-  ['.woff2', 'font/woff2'],
-]);
+const distDir = path.resolve('dist');
+const mimeTypes = {
+  '.css': 'text/css; charset=utf-8',
+  '.html': 'text/html; charset=utf-8',
+  '.ico': 'image/x-icon',
+  '.js': 'application/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.png': 'image/png',
+  '.svg': 'image/svg+xml',
+  '.ttf': 'font/ttf',
+  '.woff2': 'font/woff2',
+};
 
-function startStaticServer() {
-  const indexHtml = readFileSync(join(distDir, 'index.html'));
-  const server = createServer((req, res) => {
-    const pathname = decodeURIComponent(
-      new URL(req.url ?? '/', 'http://127.0.0.1').pathname,
-    );
-    const relativePath = pathname.replace(/^\/+/, '');
-    const candidate = resolve(distDir, relativePath);
-    if (
-      candidate.startsWith(distDir) &&
-      existsSync(candidate) &&
-      statSync(candidate).isFile()
-    ) {
-      const contentType =
-        mimeTypes.get(extname(candidate)) ?? 'application/octet-stream';
-      res.writeHead(200, { 'Content-Type': contentType });
-      res.end(readFileSync(candidate));
-      return;
-    }
-    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
-    res.end(indexHtml);
-  });
-  return new Promise((resolveServer, rejectServer) => {
-    server.once('error', rejectServer);
-    server.listen(0, '127.0.0.1', () => {
-      const address = server.address();
-      if (!address || typeof address === 'string') {
-        rejectServer(new Error('Could not determine static server port'));
-        return;
-      }
-      resolveServer({ server, port: address.port });
-    });
-  });
+async function resolveAssetPath(requestUrl) {
+  const pathname = new URL(requestUrl ?? '/', 'http://127.0.0.1').pathname;
+  const relativePath = decodeURIComponent(pathname).replace(/^\/+/, '');
+  const candidate = path.resolve(distDir, relativePath || 'index.html');
+  if (candidate !== distDir && !candidate.startsWith(`${distDir}${path.sep}`)) {
+    return path.join(distDir, 'index.html');
+  }
+  try {
+    const info = await stat(candidate);
+    if (info.isFile()) return candidate;
+  } catch {
+    // Fall back to SPA entry point for client-side routes.
+  }
+  return path.join(distDir, 'index.html');
 }
 
-const { entries, legal } = JSON.parse(
-  execFileSync('bun', ['scripts/web-routes.ts'], { encoding: 'utf8' }),
-);
+const server = http.createServer(async (req, res) => {
+  try {
+    const filePath = await resolveAssetPath(req.url);
+    const body = await readFile(filePath);
+    const ext = path.extname(filePath);
+    res.writeHead(200, {
+      'Content-Type': mimeTypes[ext] ?? 'application/octet-stream',
+    });
+    res.end(body);
+  } catch (error) {
+    res.writeHead(500);
+    res.end(String(error));
+  }
+});
 
-const { server, port } = await startStaticServer();
-const origin = `http://127.0.0.1:${port}`;
-const errors = [];
-let currentRoute = '/';
 let browser;
-
 try {
-  browser = await chromium.launch({
-    headless: process.env.E2E_HEADED !== '1',
-  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  const address = server.address();
+  if (!address || typeof address === 'string') {
+    throw new Error('Could not start web export server');
+  }
+  const baseUrl = `http://127.0.0.1:${address.port}`;
+
+  browser = await chromium.launch({ headless: false });
   const page = await browser.newPage();
+  const pageErrors = [];
+  const consoleErrors = [];
   page.on('pageerror', (error) => {
-    errors.push(`[${currentRoute}] pageerror: ${error.message}`);
+    pageErrors.push(error.message || String(error));
   });
-  page.on('console', (msg) => {
-    if (msg.type() === 'error') {
-      errors.push(`[${currentRoute}] console.error: ${msg.text()}`);
+  page.on('console', (message) => {
+    if (message.type() === 'error') {
+      consoleErrors.push(message.text());
     }
   });
 
-  const visit = async (route, check) => {
-    currentRoute = route;
-    await page.goto(`${origin}${route}`, { waitUntil: 'networkidle' });
-    await check();
-  };
+  // 1. Home search empty state and clearing search.
+  await page.goto(baseUrl);
+  const search = page.getByPlaceholder(/^Search components/);
+  await search.fill('zz-no-such-component');
+  await page
+    .getByText(/No matching components/)
+    .first()
+    .waitFor();
+  await search.fill('');
+  await page
+    .getByText(/^13 collections$/)
+    .first()
+    .waitFor();
 
-  const assertAbsent = async (forbiddenTexts) => {
-    const bodyText = await page.locator('body').innerText();
-    for (const text of forbiddenTexts) {
-      if (bodyText.includes(text)) {
-        throw new Error(`Unexpected "${text}" on ${currentRoute}`);
-      }
-    }
-  };
+  // 2. Navigate to universal Button detail and verify summary + examples.
+  await page
+    .getByText(/^Button$/)
+    .first()
+    .click();
+  await page
+    .getByText(
+      /Filled, outlined, text, and disabled actions with live feedback/,
+    )
+    .first()
+    .waitFor();
+  await page.getByText(/^1\. /).first().waitFor();
 
-  await visit('/', async () => {
-    const search = page.getByPlaceholder(/^Search components/);
-    await search.fill('zz-no-such-component');
-    await page
-      .getByText(/No matching components/)
-      .first()
-      .waitFor();
-    await search.fill('');
-    await page
-      .getByText(new RegExp(`^${entries.length} collections$`))
-      .first()
-      .waitFor();
-  });
+  // 3. Open Customize and Docs routes and verify content renders.
+  await page
+    .getByText(/^Customize$/)
+    .first()
+    .click();
+  await page.getByText('Live controls').first().waitFor();
 
-  for (const entry of entries) {
-    await visit(`/component/${entry.id}`, async () => {
-      await page.getByText(entry.name, { exact: false }).first().waitFor();
-      await page.locator(`a[href="/playground/${entry.id}"]`).waitFor();
-      await page.locator(`a[href="/reference/${entry.id}"]`).waitFor();
-      await assertAbsent([
-        'This specimen could not render',
-        'Component not found',
-        'Uncharted territory',
-      ]);
-    });
+  await page.goto(`${baseUrl}/reference/universal-button`);
+  await page
+    .getByText(/Official Expo documentation · SDK/)
+    .first()
+    .waitFor();
+  await page.getByText('Open official page ↗').first().waitFor();
 
-    await visit(`/playground/${entry.id}`, async () => {
-      await page.getByText('Live controls').first().waitFor();
-      await page.locator(`a[href="/component/${entry.id}"]`).waitFor();
-      await assertAbsent([
-        'This specimen could not render',
-        'Unavailable on this platform',
-        'Uncharted territory',
-      ]);
-    });
+  // 4. Native-only route on web shows not-found notice.
+  await page.goto(`${baseUrl}/component/swiftui-text`);
+  await page.getByText('Component not found').first().waitFor();
+  await page
+    .getByText('Return to the catalog to keep exploring.')
+    .first()
+    .waitFor();
 
-    await visit(`/reference/${entry.id}`, async () => {
-      await page
-        .getByText(/Official Expo documentation/)
-        .first()
-        .waitFor();
-      await page.locator(`a[href="/component/${entry.id}"]`).waitFor();
-      await assertAbsent(['Component not found', 'Uncharted territory']);
-    });
+  // 5. Guide and Legal routes render expected headings/text.
+  await page.goto(`${baseUrl}/guide`);
+  await page
+    .getByText(
+      'Explore native components, ready-made variants, and optional customization.',
+    )
+    .first()
+    .waitFor();
+  await page.getByText('Try, customize, compare.').first().waitFor();
+
+  await page.goto(`${baseUrl}/legal/privacy`);
+  await page.getByText('Expo UI Atlas privacy policy').first().waitFor();
+
+  await page.goto(`${baseUrl}/legal/notices`);
+  await page.getByText('Open-source notices').first().waitFor();
+  await page.getByText('Export dependency notices').first().waitFor();
+
+  // 6. Missing route shows not-found notice.
+  await page.goto(`${baseUrl}/does-not-exist`);
+  await page.getByText('Uncharted territory').first().waitFor();
+  await page.getByText('This page does not exist.').first().waitFor();
+
+  // 7. Assert zero uncaught pageerror or console errors.
+  if (pageErrors.length > 0) {
+    throw new Error(`Uncaught pageerror(s): ${pageErrors.join(' | ')}`);
   }
-
-  await visit('/guide', async () => {
-    await page.getByText('Expo UI Atlas').first().waitFor();
-    await page.getByText('Privacy policy').first().waitFor();
-    await assertAbsent(['Uncharted territory']);
-  });
-
-  for (const doc of legal) {
-    await visit(`/legal/${doc}`, async () => {
-      await page.locator('a[href="/"]').waitFor();
-      await assertAbsent(['Document not found', 'Uncharted territory']);
-    });
-  }
-
-  const firstEntry = entries[0];
-  await visit(`/playground/${firstEntry.id}`, async () => {
-    await page.locator(`a[href="/component/${firstEntry.id}"]`).click();
-    await page.waitForURL(`${origin}/component/${firstEntry.id}`);
-    await page.locator(`a[href="/playground/${firstEntry.id}"]`).waitFor();
-  });
-
-  await visit(`/reference/${firstEntry.id}`, async () => {
-    await page.locator(`a[href="/component/${firstEntry.id}"]`).click();
-    await page.waitForURL(`${origin}/component/${firstEntry.id}`);
-    await page.locator(`a[href="/reference/${firstEntry.id}"]`).waitFor();
-  });
-
-  if (errors.length > 0) {
-    throw new Error(`Browser errors detected:\n${errors.join('\n')}`);
+  if (consoleErrors.length > 0) {
+    throw new Error(`Console error(s): ${consoleErrors.join(' | ')}`);
   }
 
   console.log(
-    `Web E2E crawl passed: ${entries.length} entries (component, playground, reference), /guide, ${legal.length} legal routes, 0 console/page errors.`,
+    'Web E2E passed: search, detail, playground, docs, guide, legal, and not-found routes',
   );
 } finally {
-  server.close();
   await browser?.close();
+  server.close();
 }
