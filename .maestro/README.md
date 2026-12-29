@@ -29,3 +29,28 @@ The October 17 standalone Release validation uses source `5f140926`, whose tree 
 All six iPhone flow families passed across the initial suite and focused replays. The initial Customize test tapped the header before navigation settled; the saved flow now waits for the transition and asserts the destination sheet title before scrolling. All six iPad flow families also have passing complete executions. Its focused Customize replay uses sheet-contained gestures because phone gestures at 95% of screen width fall outside the centered form sheet, and it scrolls Reset into the visible sheet before tapping rather than selecting a clipped accessibility element. Device-specific test copies preserve the same state assertions and record these adaptations alongside the original failures. Simulator results do not establish signed physical-device, Android, exhaustive component or accessibility coverage.
 
 The platform-scope correction updates startup/search assertions to 40 iOS collections and 39 Android collections, and final-row reachability to each platform’s own final collection. Earlier runs above exercised the former all-platform catalog; these edited flows require a fresh device run and do not inherit those passes.
+
+## Flow inventory
+
+All flows under `.maestro/flows/` are discovered via `.maestro/config.yaml` and run together under `bun run test:e2e`, or individually with the Maestro CLI:
+
+```sh
+maestro --device YOUR_DEVICE_UUID test \
+  -e APP_ID=host.exp.Exponent \
+  -e EXPO_URL=exp://127.0.0.1:8087 \
+  .maestro/flows/playground-json-config.yaml
+```
+
+| Flow | Coverage |
+| --- | --- |
+| `flows/native-layout.yaml` | Navigation, filters, specimen interaction, docs/customize sheets, keyboard-open apply, and Guide top/bottom safe-area screenshots. |
+| `flows/catalog-reachability.yaml` | Platform-scoped final catalog row reachability (`catalog-swiftui-contexts` on iOS, `catalog-compose-inline-dates` on Android). |
+| `flows/catalog-search.yaml` | Empty search state, in-place query replacement, filter clearing, and Guide navigation. |
+| `flows/customization-state.yaml` | Native default preservation on untouched Apply, `override-radius` toggle, dirty JSON draft preservation across inspector edits, malformed JSON rejection, and Reset. |
+| `flows/bottom-sheet-state.yaml` | Nested `BottomSheet` inspector detents, shortcut synchronization, drag dismissal/reopening, and Reset recovery. |
+| `flows/legal-documents.yaml` | Label-based opening and `Done` dismissal of the bundled Privacy, Support, and Open-source notices sheets. |
+| `flows/playground-json-config.yaml` | Full Playground JSON configuration round-trip on `catalog-u-button`: initial default JSON verification, unknown-control schema rejection (`Unknown control: unknownControl`), valid custom JSON apply while the keyboard remains open (`variant`, `label`, `radius`, `direction`, `previewWidth`), canonical editor re-format, live control/specimen verification, `Reset example` recovery back to defaults, and `Done` dismissal. |
+| `flows/reference-docs.yaml` | Reference documentation sheet (`CatalogReferencePage` / `ReferencePanel`) navigation and dismissal: universal `Button docs` attribution, topic pill switching (`Button` ↔ `Universal`), external-only notice, bundled MIT license footer, `Done` dismissal, plus platform-native inline reference topic switching (`catalog-swiftui-buttons` on iOS, `catalog-compose-buttons` on Android). |
+| `flows/guide-legal-sheets.yaml` | Guide tab overview and platform-scoped family counts (`Universal` + `SwiftUI` on iOS; `Universal` + `Compose` on Android), official SDK 58 docs reachability, `testID`-addressed Legal document sheet navigation, content scrolling, and `Done` dismissal (`guide-privacy`, `guide-support`, `guide-notices`), and round-trip return to the Catalog tab. |
+
+The three newly added focused flows (`playground-json-config.yaml`, `reference-docs.yaml`, and `guide-legal-sheets.yaml`) follow the same outer-padding swipe gestures (to avoid the multiline `configuration-input` capturing scroll gestures while the keyboard is open) and `centerElement: true` resource scrolling (to clear the floating native tab bar), and require a fresh iOS/Android device run for runtime validation.

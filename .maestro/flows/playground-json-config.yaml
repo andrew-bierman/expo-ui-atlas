@@ -1,0 +1,153 @@
+appId: ${APP_ID}
+name: Playground JSON configuration apply and reset round-trip
+---
+- runFlow: ../support/open.yaml
+- tapOn:
+    id: catalog-u-button
+- waitForAnimationToEnd
+- assertVisible: Customize
+- tapOn: Customize
+- waitForAnimationToEnd
+- assertVisible: Customize Button
+- assertVisible: Add a point
+- assertVisible: 'Score: 0'
+# Scroll to the JSON configuration editor and verify initial defaults are loaded.
+- scrollUntilVisible:
+    element:
+      id: configuration-input
+    visibilityPercentage: 100
+- assertVisible:
+    id: configuration-input
+    text: '(?s).*"variant": "filled".*"label": "Add a point".*'
+# Replace the default JSON with an unknown control key and verify schema rejection.
+- tapOn:
+    id: configuration-input
+- longPressOn:
+    id: configuration-input
+- tapOn: Select [Aa]ll
+- eraseText: 1
+- inputText: '{"unknownControl":true}'
+- swipe:
+    start: 95%, 55%
+    end: 95%, 25%
+- scrollUntilVisible:
+    element: Apply configuration
+    visibilityPercentage: 100
+- tapOn: Apply configuration
+- assertVisible: 'Unknown control: unknownControl'
+- takeScreenshot: playground-json-unknown-control
+# Replace with a valid custom JSON configuration object and apply while the keyboard stays open.
+- repeat:
+    times: 3
+    while:
+      notVisible:
+        id: configuration-input
+    commands:
+      - swipe:
+          start: 95%, 25%
+          end: 95%, 65%
+- tapOn:
+    id: configuration-input
+    point: "95%,15%"
+- eraseText: 30
+- inputText: '{"variant":"outlined","label":"Atlas boost","radius":20,"direction":"rightToLeft","previewWidth":80}'
+- swipe:
+    start: 95%, 55%
+    end: 95%, 25%
+- scrollUntilVisible:
+    element: Apply configuration
+    visibilityPercentage: 100
+- tapOn: Apply configuration
+- assertVisible: Configuration applied
+- takeScreenshot: playground-json-applied
+# Verify the editor re-formats with the applied values and live controls reflect them.
+- repeat:
+    times: 3
+    while:
+      notVisible:
+        id: configuration-input
+    commands:
+      - swipe:
+          start: 95%, 25%
+          end: 95%, 65%
+- assertVisible:
+    id: configuration-input
+    text: '(?s).*"variant": "outlined".*"label": "Atlas boost".*"radius": 20.*'
+- repeat:
+    times: 5
+    while:
+      notVisible: 'Preview width \(%\): 80'
+    commands:
+      - swipe:
+          start: 95%, 25%
+          end: 95%, 75%
+- assertVisible: 'Preview width \(%\): 80'
+- assertVisible: rightToLeft
+- repeat:
+    times: 5
+    while:
+      notVisible: 'Corner radius: 20'
+    commands:
+      - swipe:
+          start: 95%, 25%
+          end: 95%, 75%
+- assertVisible: 'Corner radius: 20'
+# Scroll up to the live specimen and verify the applied button label is interactive.
+- repeat:
+    times: 6
+    while:
+      notVisible: '1\. An action in four forms'
+    commands:
+      - swipe:
+          start: 95%, 25%
+          end: 95%, 75%
+- assertVisible: Atlas boost
+- tapOn:
+    text: Atlas boost
+    index: 0
+- assertVisible: 'Score: 1'
+- takeScreenshot: playground-json-live-specimen
+# Reset the example and verify specimen, controls, and JSON editor return to defaults.
+- repeat:
+    times: 4
+    while:
+      notVisible: Reset example
+    commands:
+      - swipe:
+          start: 95%, 55%
+          end: 95%, 25%
+- tapOn: Reset example
+- repeat:
+    times: 4
+    while:
+      notVisible: Add a point
+    commands:
+      - swipe:
+          start: 95%, 25%
+          end: 95%, 75%
+- assertVisible: Add a point
+- assertVisible: 'Score: 0'
+- assertNotVisible: Atlas boost
+- scrollUntilVisible:
+    element: 'Corner radius: Native default'
+- assertVisible: 'Corner radius: Native default'
+- scrollUntilVisible:
+    element: 'Preview width \(%\): 100'
+- assertVisible: 'Preview width \(%\): 100'
+- scrollUntilVisible:
+    element:
+      id: configuration-input
+    visibilityPercentage: 100
+- assertVisible:
+    id: configuration-input
+    text: '(?s).*"variant": "filled".*"label": "Add a point".*'
+- assertNotVisible:
+    id: configuration-input
+    text: '(?s).*Atlas boost.*'
+- takeScreenshot: playground-json-reset
+# Dismiss the Customize sheet and confirm return to the component detail screen.
+- tapOn: Done
+- waitForAnimationToEnd
+- assertNotVisible: Customize Button
+- assertVisible: Customize
+- assertVisible: Docs
